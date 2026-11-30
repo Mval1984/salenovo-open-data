@@ -1,32 +1,32 @@
 council,region,incorporated,own_address,previous_month,previous_month_own_address,year_earlier_estimated,year_earlier_still_on_register,expected_trade,agent_share,property_share,verified_websites_so_far,food_premises_so_far
-Camden,London,4073,578,3325,536,3999,3661,1372.5,0.858,0.075,604,4
-Hackney,London,2683,418,2379,376,2410,2203,1655.9,0.844,0.116,381,9
-Islington,London,2348,341,1896,277,2592,2393,757.1,0.855,0.092,375,8
+Camden,London,4073,578,3325,536,3999,3661,1372.5,0.858,0.075,609,4
+Hackney,London,2683,418,2379,376,2410,2203,1655.9,0.844,0.116,383,9
+Islington,London,2348,341,1896,277,2592,2393,757.1,0.855,0.092,378,8
 Westminster,London,1746,792,1454,695,1866,1772,868.8,0.546,0.16,235,6
-Birmingham,West Midlands,1563,1550,1330,1320,1723,1597,628.1,0.008,0.138,146,50
+Birmingham,West Midlands,1563,1550,1330,1320,1723,1597,628.1,0.008,0.138,147,50
 Manchester,North West,1329,1060,1095,894,1479,1377,473.7,0.202,0.104,149,21
-Tower Hamlets,London,1084,914,831,696,886,827,421.5,0.157,0.114,133,5
-Newham,London,1013,958,873,840,1050,960,356.2,0.054,0.083,91,10
+Tower Hamlets,London,1084,914,831,696,886,827,421.5,0.157,0.114,134,5
+Newham,London,1013,958,873,840,1050,960,356.2,0.054,0.083,91,13
 West Suffolk,East of England,866,115,746,94,748,710,343.5,0.867,0.06,109,3
 Glasgow City,Scotland,758,634,675,568,823,774,322.2,0.164,0.148,76,22
 Waltham Forest,London,724,477,553,391,550,511,290.6,0.341,0.112,105,7
 Leeds,Yorkshire and The Humber,713,676,613,600,812,761,302.5,0.052,0.154,78,19
-Redbridge,London,709,709,653,653,829,774,280.7,0.0,0.144,61,8
+Redbridge,London,709,709,653,653,829,774,280.7,0.0,0.144,62,8
 Barnet,London,675,602,567,479,752,708,275.1,0.108,0.197,83,12
-Hillingdon,London,627,469,601,472,667,618,223.2,0.252,0.105,52,7
+Hillingdon,London,627,469,601,472,667,618,223.2,0.252,0.105,53,7
 Bradford,Yorkshire and The Humber,608,599,495,488,617,576,242.1,0.015,0.112,62,24
-Harrow,London,566,528,466,429,661,627,242.0,0.067,0.166,51,6
+Harrow,London,566,528,466,429,661,627,242.0,0.067,0.166,52,6
 City of Edinburgh,Scotland,550,455,475,416,585,547,235.5,0.173,0.098,90,8
-Ealing,London,542,542,413,413,614,564,219.7,0.0,0.135,56,8
-Liverpool,North West,541,509,482,451,668,621,224.0,0.059,0.124,53,24
+Ealing,London,542,542,413,413,614,564,219.7,0.0,0.135,56,10
+Liverpool,North West,541,509,482,451,668,621,224.0,0.059,0.124,54,25
 Buckinghamshire,South East,532,532,448,448,566,539,221.4,0.0,0.115,58,7
 Wolverhampton,West Midlands,500,500,384,384,374,348,188.6,0.0,0.088,52,6
 Enfield,London,479,443,371,356,617,576,202.1,0.075,0.177,44,10
 Croydon,London,466,458,380,374,510,473,190.6,0.017,0.109,49,6
-Brent,London,464,464,454,454,587,545,185.4,0.0,0.121,43,5
-Barking and Dagenham,London,460,460,361,361,480,443,176.6,0.0,0.061,51,3
+Brent,London,464,464,454,454,587,545,185.4,0.0,0.121,44,5
+Barking and Dagenham,London,460,460,361,361,480,443,176.6,0.0,0.061,52,3
 Leicester,East Midlands,457,457,433,433,482,448,181.8,0.0,0.131,44,16
-Hounslow,London,431,431,368,368,471,439,173.0,0.0,0.116,27,2
+Hounslow,London,431,431,368,368,471,439,173.0,0.0,0.116,27,6
 Coventry,West Midlands,423,361,341,288,505,466,157.4,0.147,0.087,38,13
 Sheffield,Yorkshire and The Humber,416,411,326,322,484,455,166.9,0.012,0.108,39,14
 Sandwell,West Midlands,389,376,307,296,413,383,152.9,0.033,0.09,28,6
@@ -34,14 +34,14 @@ Haringey,London,388,365,303,279,444,414,161.7,0.059,0.224,33,8
 Southwark,London,387,378,306,300,375,346,162.2,0.023,0.142,50,7
 City of London,London,386,358,326,305,505,476,173.9,0.073,0.28,27,2
 Kirklees,Yorkshire and The Humber,378,377,358,357,469,442,147.7,0.003,0.106,41,13
-Luton,East of England,375,375,306,306,396,365,149.2,0.0,0.107,30,6
+Luton,East of England,375,375,306,306,396,365,149.2,0.0,0.107,30,5
 Bolton,North West,362,337,304,283,443,418,151.9,0.069,0.133,29,10
 Milton Keynes,South East,356,356,268,267,410,387,142.7,0.0,0.143,37,4
 "Bristol, City of",South West,355,345,297,286,376,354,141.7,0.028,0.104,38,10
 North Yorkshire,Yorkshire and The Humber,355,345,292,281,450,428,147.4,0.028,0.118,44,13
 Doncaster,Yorkshire and The Humber,345,345,292,292,306,284,107.8,0.0,0.087,22,9
 Cheshire East,North West,344,344,292,292,387,369,149.3,0.0,0.177,48,6
-Nottingham,East Midlands,336,336,250,250,328,306,136.5,0.0,0.137,46,17
+Nottingham,East Midlands,336,336,250,250,328,306,136.5,0.0,0.137,47,17
 West Northamptonshire,East Midlands,328,328,314,314,416,391,136.4,0.0,0.107,48,4
 Hammersmith and Fulham,London,325,271,201,154,398,378,153.7,0.166,0.286,20,2
 Stockport,North West,314,282,268,248,321,305,130.4,0.102,0.131,38,13
@@ -57,11 +57,11 @@ Wandsworth,London,296,296,243,243,363,340,123.2,0.0,0.115,34,7
 County Durham,North East,295,295,243,243,346,328,121.7,0.0,0.132,36,17
 Salford,North West,291,279,270,249,338,317,120.8,0.041,0.175,30,7
 Oldham,North West,288,288,238,238,309,288,111.7,0.0,0.101,23,9
-Bromley,London,282,260,254,239,393,375,112.7,0.078,0.138,25,8
+Bromley,London,282,260,254,239,393,375,112.7,0.078,0.138,25,9
 Merton,London,268,254,250,233,349,329,109.3,0.052,0.134,22,2
 Peterborough,East of England,266,266,170,170,284,264,103.9,0.0,0.109,25,5
-Cornwall,South West,263,263,206,206,291,278,110.6,0.0,0.141,23,1
-Newcastle upon Tyne,North East,262,262,209,209,263,246,109.4,0.0,0.141,28,12
+Cornwall,South West,263,263,206,206,291,278,110.6,0.0,0.141,24,2
+Newcastle upon Tyne,North East,262,262,209,209,263,246,109.4,0.0,0.141,30,12
 Dudley,West Midlands,258,243,212,198,271,256,109.6,0.058,0.171,23,9
 Wiltshire,South West,255,255,202,202,306,293,106.0,0.0,0.141,31,8
 North Northamptonshire,East Midlands,252,252,197,197,265,251,105.1,0.0,0.115,24,8
@@ -73,14 +73,14 @@ Bury,North West,237,230,198,192,240,228,97.1,0.03,0.16,20,5
 Cheshire West and Chester,North West,234,230,246,238,278,264,99.5,0.017,0.154,29,7
 Kensington and Chelsea,London,231,210,189,168,271,252,96.2,0.091,0.152,19,0
 Bexley,London,227,210,188,181,303,286,100.5,0.075,0.176,30,9
-Rochdale,North West,219,219,183,178,252,236,84.7,0.0,0.091,14,10
+Rochdale,North West,219,219,183,178,252,236,84.7,0.0,0.091,15,10
 Brighton and Hove,South East,218,218,208,208,288,274,90.0,0.0,0.101,16,4
 Walsall,West Midlands,216,216,232,232,315,294,87.8,0.0,0.144,20,7
 Blackburn with Darwen,North West,214,214,181,181,177,166,82.3,0.0,0.098,20,2
 South Lanarkshire,Scotland,214,214,199,199,228,216,87.2,0.0,0.098,19,7
 Central Bedfordshire,East of England,213,213,197,197,224,213,89.4,0.0,0.136,21,3
 Rotherham,Yorkshire and The Humber,211,211,181,181,192,181,89.1,0.0,0.133,24,8
-Solihull,West Midlands,203,188,155,149,177,168,90.1,0.074,0.163,12,1
+Solihull,West Midlands,203,188,155,149,177,168,90.1,0.074,0.163,13,1
 Warrington,North West,203,168,179,134,225,212,92.9,0.172,0.138,28,5
 Lewisham,London,202,202,218,218,302,279,83.9,0.0,0.069,15,2
 Wakefield,Yorkshire and The Humber,200,200,192,192,268,251,81.9,0.0,0.095,24,9
@@ -116,11 +116,11 @@ Wokingham,South East,160,160,142,142,167,160,67.6,0.0,0.138,16,1
 Hertsmere,East of England,157,157,114,114,163,156,68.2,0.0,0.172,20,1
 Shropshire,West Midlands,157,157,132,132,162,154,65.3,0.0,0.115,15,9
 Calderdale,Yorkshire and The Humber,156,156,148,148,177,166,64.8,0.0,0.135,11,11
-Northumberland,North East,154,154,154,154,163,155,65.2,0.0,0.123,22,8
-Windsor and Maidenhead,South East,154,154,149,149,168,160,62.0,0.0,0.091,30,1
+Northumberland,North East,154,154,154,154,163,155,65.2,0.0,0.123,23,9
+Windsor and Maidenhead,South East,154,154,149,149,168,160,62.0,0.0,0.091,30,0
 Portsmouth,South East,153,153,140,140,180,169,65.5,0.0,0.203,17,6
 Warwick,West Midlands,153,135,118,109,146,140,62.4,0.118,0.131,17,2
-Newport,Wales,151,151,110,110,146,137,59.4,0.0,0.099,18,11
+Newport,Wales,151,151,110,110,146,137,59.4,0.0,0.099,19,11
 Swindon,South West,150,150,111,111,166,156,60.3,0.0,0.053,12,7
 Kingston upon Thames,London,148,148,163,163,183,173,62.7,0.0,0.128,18,4
 Dacorum,East of England,147,147,121,121,156,148,63.1,0.0,0.143,12,2
@@ -128,7 +128,7 @@ Ipswich,East of England,145,101,109,69,156,145,58.7,0.303,0.103,17,1
 Dartford,South East,144,139,112,109,170,161,60.1,0.035,0.139,21,1
 Elmbridge,South East,140,140,100,100,147,141,62.5,0.0,0.236,13,4
 Sevenoaks,South East,136,136,120,120,137,131,58.0,0.0,0.118,16,1
-North Tyneside,North East,134,134,88,88,143,136,56.5,0.0,0.112,21,7
+North Tyneside,North East,134,134,88,88,143,136,56.5,0.0,0.112,21,6
 Reading,South East,134,134,115,115,180,169,52.4,0.0,0.082,14,7
 Barnsley,Yorkshire and The Humber,133,133,114,114,127,119,54.3,0.0,0.083,8,4
 Gravesham,South East,133,133,99,99,127,119,55.7,0.0,0.15,12,3
@@ -145,7 +145,7 @@ Gateshead,North East,120,120,93,93,163,154,51.0,0.0,0.117,14,5
 Rhondda Cynon Taf,Wales,120,118,109,100,142,134,47.7,0.017,0.092,19,9
 Highland,Scotland,119,119,97,97,132,126,50.6,0.0,0.126,19,5
 North Somerset,South West,118,118,102,102,156,148,49.6,0.0,0.144,14,4
-Oxford,South East,117,117,97,97,136,128,48.8,0.0,0.128,14,2
+Oxford,South East,117,117,97,97,136,128,48.8,0.0,0.128,15,2
 Plymouth,South West,117,117,112,112,136,128,47.5,0.0,0.111,12,4
 Three Rivers,East of England,117,117,91,91,102,98,52.6,0.0,0.239,11,0
 West Berkshire,South East,117,117,68,68,99,95,48.7,0.0,0.12,14,1
@@ -180,15 +180,15 @@ York,Yorkshire and The Humber,97,97,89,89,129,123,42.1,0.0,0.134,11,3
 Broxbourne,East of England,95,95,106,106,107,102,40.9,0.0,0.147,7,0
 Chichester,South East,95,95,74,74,120,115,41.4,0.0,0.147,12,1
 East Hampshire,South East,95,57,76,57,116,110,42.9,0.4,0.126,16,3
-Stratford-on-Avon,West Midlands,95,95,97,97,108,103,41.2,0.0,0.168,9,2
+Stratford-on-Avon,West Midlands,95,95,97,97,108,103,41.2,0.0,0.168,10,2
 Tunbridge Wells,South East,94,94,90,90,78,75,41.3,0.0,0.128,12,1
 Bath and North East Somerset,South West,93,93,81,81,101,97,40.4,0.0,0.151,14,1
 East Devon,South West,93,93,61,61,73,70,41.5,0.0,0.333,7,2
-Tendring,East of England,93,93,62,62,91,86,37.7,0.0,0.086,13,2
+Tendring,East of England,93,93,62,62,91,86,37.7,0.0,0.086,14,3
 Thanet,South East,93,93,87,87,104,98,39.6,0.0,0.172,14,4
 South Kesteven,East Midlands,92,92,66,66,109,103,40.0,0.0,0.174,13,0
 Gloucester,South West,91,91,75,75,93,88,37.2,0.0,0.099,7,2
-North Lincolnshire,Yorkshire and The Humber,91,91,86,86,81,76,37.7,0.0,0.066,12,2
+North Lincolnshire,Yorkshire and The Humber,91,91,86,86,81,76,37.7,0.0,0.066,13,2
 Redcar and Cleveland,North East,91,91,51,51,91,85,37.8,0.0,0.088,5,3
 Crawley,South East,90,90,68,68,119,111,34.9,0.0,0.089,10,1
 Test Valley,South East,89,89,66,66,92,88,36.6,0.0,0.079,17,0
@@ -211,7 +211,7 @@ Woking,South East,82,82,76,76,107,101,34.2,0.0,0.122,8,1
 Burnley,North West,81,81,58,58,66,62,31.3,0.0,0.062,9,1
 Darlington,North East,81,81,63,63,139,131,32.2,0.0,0.123,6,4
 Uttlesford,East of England,81,81,51,51,83,79,34.8,0.0,0.062,9,0
-Cotswold,South West,79,79,50,50,66,63,34.5,0.0,0.127,10,2
+Cotswold,South West,79,79,50,50,66,63,34.5,0.0,0.127,11,2
 Flintshire,Wales,79,79,53,53,74,70,33.4,0.0,0.139,12,2
 Cannock Chase,West Midlands,78,78,61,61,54,51,34.3,0.0,0.141,10,1
 Halton,North West,78,78,49,49,93,87,33.2,0.0,0.141,15,3
@@ -226,13 +226,13 @@ South Oxfordshire,South East,76,76,80,80,107,102,32.4,0.0,0.092,14,1
 Vale of Glamorgan,Wales,76,76,67,67,73,69,31.8,0.0,0.092,4,0
 Ards and North Down,Northern Ireland,74,74,48,48,99,93,30.3,0.0,0.149,8,4
 Newark and Sherwood,East Midlands,74,74,59,59,69,65,32.3,0.0,0.189,4,2
-South Norfolk,East of England,74,74,53,53,76,73,31.2,0.0,0.135,9,1
+South Norfolk,East of England,74,74,53,53,76,73,31.2,0.0,0.135,10,1
 South Tyneside,North East,74,74,65,65,98,92,31.2,0.0,0.149,8,0
 Falkirk,Scotland,73,73,83,83,71,67,29.5,0.0,0.11,12,1
 Horsham,South East,73,73,79,79,110,105,32.1,0.0,0.123,9,1
 King's Lynn and West Norfolk,East of England,73,73,50,50,77,73,29.3,0.0,0.082,8,1
 Lincoln,East Midlands,73,73,55,55,69,65,29.2,0.0,0.055,9,1
-South Holland,East Midlands,73,54,74,63,89,84,33.4,0.26,0.137,6,2
+South Holland,East Midlands,73,54,74,63,89,84,33.4,0.26,0.137,7,2
 Runnymede,South East,72,66,78,67,88,84,30.2,0.083,0.139,5,1
 South Ribble,North West,72,72,65,65,82,78,30.4,0.0,0.181,14,7
 Chorley,North West,71,71,75,75,78,74,31.0,0.0,0.099,7,1
@@ -253,7 +253,7 @@ West Lancashire,North West,68,68,57,57,76,72,29.2,0.0,0.132,11,3
 Tewkesbury,South West,67,67,45,45,83,80,28.3,0.0,0.149,11,0
 Castle Point,East of England,66,66,62,62,67,64,28.6,0.0,0.152,8,1
 Hastings,South East,66,66,50,50,53,50,26.8,0.0,0.091,10,1
-Amber Valley,East Midlands,65,65,56,56,94,89,27.8,0.0,0.123,8,1
+Amber Valley,East Midlands,65,65,56,56,94,89,27.8,0.0,0.123,8,2
 Bracknell Forest,South East,65,65,68,68,97,92,27.6,0.0,0.123,10,1
 Harborough,East Midlands,65,65,60,60,63,60,27.8,0.0,0.123,12,0
 South Ayrshire,Scotland,65,65,57,57,71,67,27.0,0.0,0.123,7,2
@@ -273,7 +273,7 @@ Rushmoor,South East,62,62,66,66,78,74,26.4,0.0,0.21,6,1
 Chesterfield,East Midlands,61,61,38,38,84,80,24.8,0.0,0.131,11,0
 Fenland,East of England,61,61,47,47,59,55,25.1,0.0,0.082,7,3
 Hart,South East,61,61,50,50,71,68,25.6,0.0,0.148,8,1
-Hinckley and Bosworth,East Midlands,61,61,58,58,78,74,26.3,0.0,0.197,7,2
+Hinckley and Bosworth,East Midlands,61,61,58,58,78,74,26.3,0.0,0.197,8,2
 Lisburn and Castlereagh,Northern Ireland,61,61,50,50,69,65,24.2,0.0,0.131,10,3
 Mole Valley,South East,61,61,43,43,66,63,26.5,0.0,0.148,11,0
 North Ayrshire,Scotland,61,61,52,52,50,47,23.7,0.0,0.049,7,3
@@ -300,7 +300,7 @@ Stirling,Scotland,54,54,46,46,57,54,23.5,0.0,0.056,10,0
 East Lothian,Scotland,53,53,49,49,42,40,22.8,0.0,0.038,9,0
 Epsom and Ewell,South East,52,52,76,76,76,73,21.8,0.0,0.077,7,2
 Mansfield,East Midlands,52,52,44,44,76,71,21.7,0.0,0.135,5,1
-Breckland,East of England,51,51,55,55,71,68,21.2,0.0,0.176,5,2
+Breckland,East of England,51,51,55,55,71,68,21.2,0.0,0.176,5,3
 Maldon,East of England,51,51,40,40,58,55,23.4,0.0,0.294,6,1
 Scottish Borders,Scotland,51,51,48,48,52,50,21.2,0.0,0.118,6,2
 Ashfield,East Midlands,50,50,61,61,81,76,20.6,0.0,0.16,1,0
@@ -309,12 +309,12 @@ Angus,Scotland,49,49,30,30,68,64,19.8,0.0,0.102,5,1
 Broxtowe,East Midlands,49,49,46,46,63,60,20.9,0.0,0.122,9,1
 North West Leicestershire,East Midlands,49,49,47,47,59,56,20.7,0.0,0.061,6,0
 Stroud,South West,49,49,55,55,54,52,19.9,0.0,0.102,8,2
-High Peak,East Midlands,48,48,49,49,61,58,20.2,0.0,0.083,5,1
+High Peak,East Midlands,48,48,49,49,61,58,20.2,0.0,0.083,6,1
 North East Derbyshire,East Midlands,48,48,43,43,47,45,19.4,0.0,0.125,3,3
 Causeway Coast and Glens,Northern Ireland,47,47,34,34,58,55,21.5,0.0,0.277,4,1
 Great Yarmouth,East of England,47,47,43,43,65,60,20.2,0.0,0.17,8,0
 Powys,Wales,47,47,26,26,52,50,20.2,0.0,0.17,3,0
-Redditch,West Midlands,47,47,46,46,54,51,19.1,0.0,0.191,10,1
+Redditch,West Midlands,47,47,46,46,54,51,19.1,0.0,0.191,11,1
 Rossendale,North West,47,47,32,32,54,51,18.3,0.0,0.128,7,3
 Antrim and Newtownabbey,Northern Ireland,46,46,48,48,70,66,19.0,0.0,0.13,5,0
 Mid and East Antrim,Northern Ireland,46,46,36,36,41,39,19.0,0.0,0.087,4,1
@@ -331,7 +331,7 @@ Babergh,East of England,42,42,40,40,51,49,17.7,0.0,0.143,7,0
 Staffordshire Moorlands,West Midlands,42,42,33,33,48,46,16.5,0.0,0.048,4,5
 Fermanagh and Omagh,Northern Ireland,41,41,42,42,42,40,17.5,0.0,0.171,3,4
 North Warwickshire,West Midlands,41,41,43,43,47,44,18.2,0.0,0.122,6,0
-Forest of Dean,South West,40,40,23,23,33,31,17.6,0.0,0.1,6,2
+Forest of Dean,South West,40,40,23,23,33,31,17.6,0.0,0.1,6,1
 Malvern Hills,West Midlands,40,40,44,44,42,40,15.9,0.0,0.075,4,3
 Hartlepool,North East,39,39,44,44,53,50,17.2,0.0,0.205,2,3
 Tamworth,West Midlands,39,39,37,37,55,52,17.0,0.0,0.256,0,0
@@ -351,7 +351,7 @@ Isle of Anglesey,Wales,26,26,21,21,32,30,10.4,0.0,0.038,2,1
 Ceredigion,Wales,25,25,22,22,32,30,11.0,0.0,0.2,3,1
 Rutland,East Midlands,25,25,17,17,19,18,11.1,0.0,0.16,2,0
 Merthyr Tydfil,Wales,23,23,21,21,26,24,9.4,0.0,0.13,1,3
-Melton,East Midlands,22,22,20,20,36,34,8.6,0.0,0.045,2,0
+Melton,East Midlands,22,22,20,20,36,34,8.6,0.0,0.045,2,1
 Torridge,South West,22,22,30,30,23,22,9.3,0.0,0.045,3,0
 West Devon,South West,21,21,20,20,29,28,7.9,0.0,0.048,4,1
 Blaenau Gwent,Wales,16,16,22,22,32,30,6.5,0.0,0.25,0,0
