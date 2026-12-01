@@ -1,9 +1,9 @@
 council,region,incorporated,own_address,previous_month,previous_month_own_address,year_earlier_estimated,year_earlier_still_on_register,expected_trade,agent_share,property_share,verified_websites_so_far,food_premises_so_far
 Camden,London,3325,536,3645,550,3021,2733,1117.2,0.839,0.08,376,0
-Hackney,London,2379,376,3243,600,2097,1894,1500.2,0.842,0.117,244,0
-Islington,London,1896,277,2342,361,2310,2111,613.8,0.854,0.089,210,0
+Hackney,London,2379,376,3243,600,2097,1894,1500.2,0.842,0.117,245,0
+Islington,London,1896,277,2342,361,2310,2111,613.8,0.854,0.089,211,0
 Westminster,London,1454,695,1767,856,1575,1486,730.7,0.522,0.18,142,0
-Birmingham,West Midlands,1330,1320,1606,1591,1515,1390,529.4,0.008,0.137,105,0
+Birmingham,West Midlands,1330,1320,1606,1591,1515,1390,529.4,0.008,0.137,106,0
 Manchester,North West,1095,894,1343,1087,1426,1315,392.6,0.184,0.106,114,0
 Newham,London,873,840,1060,1021,865,781,310.9,0.038,0.069,58,0
 Tower Hamlets,London,831,696,983,802,743,688,329.1,0.162,0.088,72,0
@@ -15,8 +15,8 @@ Hillingdon,London,601,472,635,482,605,555,216.9,0.215,0.118,44,0
 Barnet,London,567,479,712,634,678,634,232.5,0.155,0.194,39,0
 Waltham Forest,London,553,391,648,440,480,442,222.3,0.293,0.092,54,0
 Bradford,Yorkshire and The Humber,495,488,515,506,556,514,194.1,0.014,0.107,29,0
-Liverpool,North West,482,451,494,463,556,512,198.4,0.064,0.12,52,0
-City of Edinburgh,Scotland,475,416,477,410,604,560,201.8,0.124,0.139,43,0
+Liverpool,North West,482,451,494,463,556,512,198.4,0.064,0.12,53,0
+City of Edinburgh,Scotland,475,416,477,410,604,560,201.8,0.124,0.139,44,0
 Harrow,London,466,429,599,570,558,526,198.6,0.079,0.197,26,0
 Brent,London,454,454,532,532,498,458,178.4,0.0,0.093,22,0
 Buckinghamshire,South East,448,448,507,507,460,435,187.7,0.0,0.154,33,0
