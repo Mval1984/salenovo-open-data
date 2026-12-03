@@ -2,7 +2,7 @@
 
 Counts of new UK companies, and what became of them, from the Companies House register. Every file here is published on [salenovo.com](https://www.salenovo.com/), and each section links to the page that explains it.
 
-Updated 1 December 2026. The site's figures change every week, so the copy on the site is always the latest.
+Updated 3 December 2026. The site's figures change every week, so the copy on the site is always the latest.
 
 ## What's here
 
@@ -15,6 +15,7 @@ Updated 1 December 2026. The site's figures change every week, so the copy on th
 * **`research/mass-formation-addresses/`**: the downloads for [this research piece](https://www.salenovo.com/research/mass-formation-addresses/).
 * **`research/pubs/`**: the downloads for [this research piece](https://www.salenovo.com/research/pubs/).
 * **`research/what-britain-starts-now/`**: the downloads for [this research piece](https://www.salenovo.com/research/what-britain-starts-now/).
+* **`research/where-companies-start-and-last/`**: the downloads for [this research piece](https://www.salenovo.com/research/where-companies-start-and-last/).
 * **`research/which-new-companies-last/`**: the downloads for [this research piece](https://www.salenovo.com/research/which-new-companies-last/).
 
 ## Licence and citation
