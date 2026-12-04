@@ -1,651 +1,651 @@
 constituency,code,nation,companies_own_address,survived_3y_pct,traded_pct,companies_all,agent_address_pct,rank,of
-Aberafan Maesteg,W07000081,Wales,894,46.4,31.8,894,0.0,516.0,649.0
-Aberdeen North,S14000060,Scotland,1020,52.1,37.0,1020,0.0,367.0,649.0
-Aberdeen South,S14000061,Scotland,2001,57.1,39.1,2001,0.0,238.0,649.0
-Aberdeenshire North and Moray East,S14000062,Scotland,868,59.6,45.6,868,0.0,165.0,649.0
-Airdrie and Shotts,S14000063,Scotland,1044,46.6,30.5,1044,0.0,507.0,649.0
-Aldershot,E14001063,England,1855,54.3,37.7,1855,0.0,309.0,649.0
-Aldridge-Brownhills,E14001064,England,1672,51.6,35.5,1672,0.0,379.0,649.0
-Alloa and Grangemouth,S14000064,Scotland,857,51.3,36.3,857,0.0,391.0,649.0
-Altrincham and Sale West,E14001065,England,2776,62.2,43.1,4233,34.4,75.0,649.0
-Alyn and Deeside,W07000082,Wales,1288,47.3,31.8,1288,0.0,483.0,649.0
-Amber Valley,E14001066,England,1014,53.7,37.7,1014,0.0,322.0,649.0
-Angus and Perthshire Glens,S14000065,Scotland,850,58.9,44.2,850,0.0,189.0,649.0
-Arbroath and Broughty Ferry,S14000066,Scotland,978,54.6,36.6,978,0.0,304.0,649.0
-"Argyll, Bute and South Lochaber",S14000067,Scotland,781,61.3,43.1,781,0.0,103.0,649.0
-Arundel and South Downs,E14001067,England,1206,60.8,42.0,1206,0.0,116.0,649.0
-Ashfield,E14001068,England,1071,46.2,32.0,1071,0.0,520.0,649.0
-Ashford,E14001069,England,1847,55.3,37.8,1847,0.0,287.0,649.0
-Ashton-under-Lyne,E14001070,England,1888,46.0,30.1,1888,0.0,526.0,649.0
-Aylesbury,E14001071,England,1913,53.4,36.3,1913,0.0,333.0,649.0
-"Ayr, Carrick and Cumnock",S14000107,Scotland,905,54.6,38.6,905,0.0,306.0,649.0
-Banbury,E14001072,England,1633,53.3,36.1,1633,0.0,334.0,649.0
-Bangor Aberconwy,W07000083,Wales,970,60.7,44.5,970,0.0,121.0,649.0
-Barking,E14001073,England,5386,39.4,25.4,5386,0.0,619.0,649.0
-Barnsley North,E14001074,England,1513,51.1,37.0,1513,0.0,395.0,649.0
-Barnsley South,E14001075,England,1069,42.3,29.6,1069,0.0,581.0,649.0
-Barrow and Furness,E14001076,England,991,51.7,35.7,991,0.0,377.0,649.0
-Basildon and Billericay,E14001077,England,2311,60.9,39.0,2719,15.0,111.0,649.0
-Basingstoke,E14001078,England,1348,53.7,34.9,1348,0.0,323.0,649.0
-Bassetlaw,E14001079,England,1311,51.4,35.6,1311,0.0,389.0,649.0
-Bath,E14001080,England,1697,59.8,42.0,1697,0.0,154.0,649.0
-Bathgate and Linlithgow,S14000068,Scotland,978,50.8,36.0,978,0.0,406.0,649.0
-Battersea,E14001081,England,2666,45.9,29.0,2666,0.0,530.0,649.0
-Beaconsfield,E14001082,England,2457,64.0,45.1,2457,0.0,36.0,649.0
-Beckenham and Penge,E14001083,England,2073,52.9,36.3,3122,33.6,342.0,649.0
-Bedford,E14001084,England,2648,41.1,26.7,2824,6.2,597.0,649.0
-Belfast East,N05000001,Northern Ireland,1489,50.1,33.6,1489,0.0,426.0,649.0
-Belfast North,N05000002,Northern Ireland,1005,49.1,34.9,1005,0.0,449.0,649.0
-Belfast South and Mid Down,N05000003,Northern Ireland,2717,49.0,32.4,2717,0.0,453.0,649.0
-Belfast West,N05000004,Northern Ireland,792,46.0,31.3,792,0.0,529.0,649.0
-Bermondsey and Old Southwark,E14001085,England,4351,47.4,31.5,5927,26.6,480.0,649.0
-"Berwickshire, Roxburgh and Selkirk",S14000108,Scotland,778,63.9,47.4,778,0.0,41.0,649.0
-Bethnal Green and Stepney,E14001086,England,5985,47.9,30.7,7419,19.3,468.0,649.0
-Beverley and Holderness,E14001087,England,1077,61.4,45.8,1077,0.0,95.0,649.0
-Bexhill and Battle,E14001088,England,1427,64.3,43.4,1427,0.0,28.0,649.0
-Bexleyheath and Crayford,E14001089,England,1952,48.1,29.9,1952,0.0,465.0,649.0
-Bicester and Woodstock,E14001090,England,1661,64.0,44.6,1661,0.0,37.0,649.0
-Birkenhead,E14001091,England,1782,47.8,32.2,1782,0.0,474.0,649.0
-Birmingham Edgbaston,E14001092,England,3324,45.0,30.6,3475,4.3,545.0,649.0
-Birmingham Erdington,E14001093,England,2795,35.6,21.7,3157,11.5,640.0,649.0
-Birmingham Hall Green and Moseley,E14001094,England,3591,41.0,26.3,3591,0.0,598.0,649.0
-Birmingham Hodge Hill and Solihull North,E14001095,England,2516,31.3,19.4,2516,0.0,649.0,649.0
-Birmingham Ladywood,E14001096,England,10503,43.1,26.1,11023,4.7,573.0,649.0
-Birmingham Northfield,E14001097,England,1482,46.9,31.6,1758,15.7,492.0,649.0
-Birmingham Perry Barr,E14001098,England,3701,34.6,22.1,3701,0.0,641.0,649.0
-Birmingham Selly Oak,E14001099,England,1434,39.5,25.4,1434,0.0,616.0,649.0
-Birmingham Yardley,E14001100,England,3753,34.0,21.0,3753,0.0,644.0,649.0
-Bishop Auckland,E14001101,England,967,60.9,42.4,967,0.0,112.0,649.0
-Blackburn,E14001102,England,2626,49.0,34.7,2626,0.0,450.0,649.0
-Blackley and Middleton South,E14001103,England,2759,38.3,24.0,4415,37.5,627.0,649.0
-Blackpool North and Fleetwood,E14001104,England,976,54.3,36.6,976,0.0,310.0,649.0
-Blackpool South,E14001105,England,2122,40.5,25.1,2122,0.0,607.0,649.0
-Blaenau Gwent and Rhymney,W07000084,Wales,779,45.3,29.8,779,0.0,541.0,649.0
-Blaydon and Consett,E14001106,England,894,51.6,36.1,894,0.0,380.0,649.0
-Blyth and Ashington,E14001107,England,948,44.3,30.0,948,0.0,557.0,649.0
-Bognor Regis and Littlehampton,E14001108,England,1119,48.8,34.6,1119,0.0,455.0,649.0
-Bolsover,E14001109,England,969,56.1,36.6,969,0.0,268.0,649.0
-Bolton North East,E14001110,England,3229,47.1,30.9,3229,0.0,486.0,649.0
-Bolton South and Walkden,E14001111,England,3140,43.4,29.3,3713,15.4,570.0,649.0
-Bolton West,E14001112,England,1903,52.0,35.2,2365,19.5,368.0,649.0
-Bootle,E14001113,England,1771,41.6,26.5,1771,0.0,590.0,649.0
-Boston and Skegness,E14001114,England,1428,42.9,30.9,1428,0.0,576.0,649.0
-Bournemouth East,E14001115,England,2028,47.2,31.7,2028,0.0,484.0,649.0
-Bournemouth West,E14001116,England,2380,50.1,33.8,2380,0.0,424.0,649.0
-Bracknell,E14001117,England,1329,52.8,34.8,1329,0.0,347.0,649.0
-Bradford East,E14001118,England,2638,38.4,24.6,2638,0.0,626.0,649.0
-Bradford South,E14001119,England,1644,45.4,30.5,1644,0.0,536.0,649.0
-Bradford West,E14001120,England,4178,40.0,24.5,4347,3.9,612.0,649.0
-Braintree,E14001121,England,1420,55.1,37.5,1420,0.0,293.0,649.0
-"Brecon, Radnor and Cwm Tawe",W07000085,Wales,719,58.8,42.3,719,0.0,194.0,649.0
-Brent East,E14001122,England,4614,40.4,26.0,4614,0.0,608.0,649.0
-Brent West,E14001123,England,4849,46.7,30.7,4849,0.0,498.0,649.0
-Brentford and Isleworth,E14001124,England,4552,45.4,31.1,4552,0.0,537.0,649.0
-Brentwood and Ongar,E14001125,England,2570,61.9,40.8,2570,0.0,83.0,649.0
-Bridgend,W07000086,Wales,1219,52.4,33.6,1219,0.0,358.0,649.0
-Bridgwater,E14001126,England,910,50.1,37.0,910,0.0,425.0,649.0
-Bridlington and The Wolds,E14001127,England,866,60.3,45.2,866,0.0,133.0,649.0
-Brigg and Immingham,E14001128,England,989,55.5,36.8,989,0.0,283.0,649.0
-Brighton Kemptown and Peacehaven,E14001129,England,1095,48.5,32.1,1095,0.0,462.0,649.0
-Brighton Pavilion,E14001130,England,2576,60.9,42.5,2576,0.0,113.0,649.0
-Bristol Central,E14001131,England,2333,60.9,43.9,2333,0.0,114.0,649.0
-Bristol East,E14001132,England,1794,47.8,31.7,1794,0.0,475.0,649.0
-Bristol North East,E14001133,England,1477,50.2,35.4,1477,0.0,419.0,649.0
-Bristol North West,E14001134,England,1647,51.1,37.2,2305,28.5,396.0,649.0
-Bristol South,E14001135,England,1275,49.6,35.1,1275,0.0,439.0,649.0
-Broadland and Fakenham,E14001136,England,878,63.2,42.9,878,0.0,53.0,649.0
-Bromley and Biggin Hill,E14001137,England,2330,58.9,39.4,2330,0.0,185.0,649.0
-Bromsgrove,E14001138,England,1561,63.1,43.3,2080,25.0,56.0,649.0
-Broxbourne,E14001139,England,2561,60.6,38.9,2561,0.0,122.0,649.0
-Broxtowe,E14001140,England,1142,57.8,41.1,1142,0.0,215.0,649.0
-Buckingham and Bletchley,E14001141,England,2142,54.0,36.3,2142,0.0,318.0,649.0
-Burnley,E14001142,England,1718,47.3,29.6,1718,0.0,482.0,649.0
-Burton and Uttoxeter,E14001143,England,2139,41.9,27.7,2139,0.0,586.0,649.0
-Bury North,E14001144,England,2059,48.2,33.4,2059,0.0,464.0,649.0
-Bury South,E14001145,England,2581,54.2,33.7,3178,18.8,313.0,649.0
-Bury St Edmunds and Stowmarket,E14001146,England,1224,65.4,48.8,1224,0.0,19.0,649.0
-Caerfyrddin,W07000087,Wales,1054,61.7,43.4,1054,0.0,92.0,649.0
-Caerphilly,W07000088,Wales,902,52.5,34.8,902,0.0,357.0,649.0
-"Caithness, Sutherland and Easter Ross",S14000069,Scotland,852,63.5,47.5,852,0.0,47.0,649.0
-Calder Valley,E14001147,England,1324,56.6,37.7,1324,0.0,253.0,649.0
-Camborne and Redruth,E14001148,England,975,56.0,36.5,975,0.0,272.0,649.0
-Cambridge,E14001149,England,1821,58.0,37.1,3040,40.1,210.0,649.0
-Cannock Chase,E14001150,England,1442,56.2,40.6,1442,0.0,265.0,649.0
-Canterbury,E14001151,England,1622,55.1,38.6,1781,8.9,294.0,649.0
-Cardiff East,W07000089,Wales,1802,46.4,28.4,1802,0.0,517.0,649.0
-Cardiff North,W07000090,Wales,1397,60.2,43.5,1397,0.0,137.0,649.0
-Cardiff South and Penarth,W07000091,Wales,2589,49.8,32.4,2589,0.0,435.0,649.0
-Cardiff West,W07000092,Wales,1469,50.5,33.4,1469,0.0,414.0,649.0
-Carlisle,E14001152,England,1220,57.0,37.9,1220,0.0,239.0,649.0
-Carshalton and Wallington,E14001153,England,1907,57.0,37.5,1907,0.0,240.0,649.0
-Castle Point,E14001154,England,1766,59.8,40.4,1766,0.0,155.0,649.0
-Central Ayrshire,S14000109,Scotland,868,51.5,36.3,868,0.0,388.0,649.0
-Central Devon,E14001155,England,995,66.6,49.4,995,0.0,8.0,649.0
-Central Suffolk and North Ipswich,E14001156,England,1056,58.3,42.4,1056,0.0,205.0,649.0
-Ceredigion Preseli,W07000093,Wales,751,59.8,43.4,751,0.0,158.0,649.0
-Chatham and Aylesford,E14001157,England,1761,52.6,34.8,1761,0.0,352.0,649.0
-Cheadle,E14001158,England,2249,60.0,39.7,2766,18.7,143.0,649.0
-Chelmsford,E14001159,England,2077,52.8,35.1,2077,0.0,348.0,649.0
-Chelsea and Fulham,E14001160,England,4082,46.8,30.2,4082,0.0,494.0,649.0
-Cheltenham,E14001161,England,2011,63.6,45.0,2011,0.0,44.0,649.0
-Chesham and Amersham,E14001162,England,2055,65.9,45.9,2055,0.0,12.0,649.0
-Chester North and Neston,E14001163,England,1527,55.3,38.0,1527,0.0,288.0,649.0
-Chester South and Eddisbury,E14001164,England,1572,62.8,41.0,1572,0.0,60.0,649.0
-Chesterfield,E14001165,England,1187,58.7,42.5,1187,0.0,195.0,649.0
-Chichester,E14001166,England,1508,61.1,42.2,1508,0.0,105.0,649.0
-Chingford and Woodford Green,E14001167,England,2862,50.5,33.3,3114,8.1,411.0,649.0
-Chippenham,E14001168,England,1326,63.0,47.4,1326,0.0,57.0,649.0
-Chipping Barnet,E14001169,England,3706,59.7,38.8,3894,4.8,160.0,649.0
-Chorley,E14001170,England,1698,60.0,33.5,1698,0.0,144.0,649.0
-Christchurch,E14001171,England,1212,59.2,39.5,1909,36.5,177.0,649.0
-Cities of London and Westminster,E14001172,England,27255,62.1,44.2,47239,42.3,77.0,649.0
-City of Durham,E14001173,England,1259,55.3,39.6,1259,0.0,289.0,649.0
-Clacton,E14001174,England,1036,46.5,31.7,1036,0.0,509.0,649.0
-Clapham and Brixton Hill,E14001175,England,2287,41.0,27.4,2287,0.0,599.0,649.0
-Clwyd East,W07000094,Wales,930,55.8,38.8,930,0.0,279.0,649.0
-Clwyd North,W07000095,Wales,1136,54.8,37.2,1136,0.0,301.0,649.0
-Coatbridge and Bellshill,S14000070,Scotland,1047,45.2,30.7,1047,0.0,542.0,649.0
-Colchester,E14001176,England,2108,50.4,31.6,2108,0.0,415.0,649.0
-Colne Valley,E14001177,England,1159,59.3,42.0,1159,0.0,174.0,649.0
-Congleton,E14001178,England,1397,59.9,43.1,1397,0.0,150.0,649.0
-Corby and East Northamptonshire,E14001179,England,1922,53.9,36.2,2502,23.2,319.0,649.0
-Coventry East,E14001180,England,3184,31.9,18.4,3184,0.0,648.0,649.0
-Coventry North West,E14001181,England,2273,39.9,25.7,2501,9.1,613.0,649.0
-Coventry South,E14001182,England,3161,43.1,27.5,4925,35.8,574.0,649.0
-Cowdenbeath and Kirkcaldy,S14000071,Scotland,981,47.9,32.9,981,0.0,473.0,649.0
-Cramlington and Killingworth,E14001183,England,978,56.2,39.2,978,0.0,266.0,649.0
-Crawley,E14001184,England,1857,47.0,31.9,1857,0.0,490.0,649.0
-Crewe and Nantwich,E14001185,England,1654,48.9,34.3,1654,0.0,454.0,649.0
-Croydon East,E14001186,England,2472,40.8,24.8,2472,0.0,601.0,649.0
-Croydon South,E14001187,England,2353,49.9,33.2,3233,27.2,429.0,649.0
-Croydon West,E14001188,England,4894,42.1,25.9,5163,5.2,584.0,649.0
-Cumbernauld and Kirkintilloch,S14000072,Scotland,892,48.1,34.0,892,0.0,467.0,649.0
-Dagenham and Rainham,E14001189,England,5073,45.9,28.7,5073,0.0,531.0,649.0
-Darlington,E14001190,England,1413,52.6,32.9,1413,0.0,353.0,649.0
-Dartford,E14001191,England,3071,52.9,35.4,3243,5.3,343.0,649.0
-Daventry,E14001192,England,1621,61.0,41.6,1621,0.0,108.0,649.0
-Derby North,E14001193,England,1667,48.6,34.6,1970,15.4,460.0,649.0
-Derby South,E14001194,England,2987,44.3,29.8,2987,0.0,558.0,649.0
-Derbyshire Dales,E14001195,England,990,66.9,45.3,990,0.0,7.0,649.0
-Dewsbury and Batley,E14001196,England,2224,43.6,30.5,2224,0.0,564.0,649.0
-Didcot and Wantage,E14001197,England,1347,61.9,43.5,1347,0.0,84.0,649.0
-Doncaster Central,E14001198,England,3281,38.1,25.1,3281,0.0,629.0,649.0
-Doncaster East and the Isle of Axholme,E14001199,England,1338,52.1,34.6,1585,15.6,365.0,649.0
-Doncaster North,E14001200,England,1407,48.6,27.4,1407,0.0,461.0,649.0
-Dorking and Horley,E14001201,England,1466,62.7,43.2,1466,0.0,64.0,649.0
-Dover and Deal,E14001202,England,1321,52.6,31.3,1321,0.0,354.0,649.0
-Droitwich and Evesham,E14001203,England,1508,60.5,44.1,1968,23.4,124.0,649.0
-Dudley,E14001204,England,1597,47.1,33.1,1761,9.3,487.0,649.0
-Dulwich and West Norwood,E14001205,England,2645,42.0,27.3,2645,0.0,585.0,649.0
-Dumfries and Galloway,S14000073,Scotland,605,57.7,42.8,605,0.0,220.0,649.0
-"Dumfriesshire, Clydesdale and Tweeddale",S14000074,Scotland,603,60.2,41.6,603,0.0,136.0,649.0
-Dundee Central,S14000075,Scotland,1629,52.9,35.0,1629,0.0,346.0,649.0
-Dunfermline and Dollar,S14000076,Scotland,961,53.3,35.7,961,0.0,335.0,649.0
-Dunstable and Leighton Buzzard,E14001206,England,2150,58.4,41.4,2150,0.0,202.0,649.0
-Dwyfor Meirionnydd,W07000096,Wales,736,61.0,42.5,736,0.0,110.0,649.0
-Ealing Central and Acton,E14001207,England,5052,49.1,31.2,8302,39.1,447.0,649.0
-Ealing North,E14001208,England,3002,47.1,29.7,3002,0.0,488.0,649.0
-Ealing Southall,E14001209,England,4028,44.3,29.4,4028,0.0,559.0,649.0
-Earley and Woodley,E14001210,England,1713,54.8,39.8,1713,0.0,299.0,649.0
-Easington,E14001211,England,846,46.7,32.4,846,0.0,499.0,649.0
-East Antrim,N05000005,Northern Ireland,760,60.7,40.9,760,0.0,119.0,649.0
-East Grinstead and Uckfield,E14001212,England,1441,59.4,40.2,1441,0.0,170.0,649.0
-East Ham,E14001213,England,7592,32.5,19.3,7775,2.4,647.0,649.0
-East Hampshire,E14001214,England,1152,65.6,45.6,1762,34.6,15.0,649.0
-East Kilbride and Strathaven,S14000077,Scotland,1144,56.4,40.6,1144,0.0,260.0,649.0
-East Londonderry,N05000006,Northern Ireland,727,60.7,41.0,727,0.0,120.0,649.0
-East Renfrewshire,S14000021,Scotland,1094,59.8,39.9,1094,0.0,157.0,649.0
-East Surrey,E14001215,England,1890,61.6,43.9,1890,0.0,93.0,649.0
-East Thanet,E14001216,England,1886,52.2,34.4,1886,0.0,361.0,649.0
-East Wiltshire,E14001217,England,1057,58.8,37.5,1057,0.0,190.0,649.0
-East Worthing and Shoreham,E14001218,England,1275,55.3,38.4,1275,0.0,290.0,649.0
-Eastbourne,E14001219,England,1590,56.7,37.9,1765,9.9,250.0,649.0
-Eastleigh,E14001220,England,1528,63.9,45.7,1528,0.0,38.0,649.0
-Edinburgh East and Musselburgh,S14000078,Scotland,2242,40.8,23.0,2242,0.0,604.0,649.0
-Edinburgh North and Leith,S14000079,Scotland,2780,56.8,40.4,3890,28.5,249.0,649.0
-Edinburgh South,S14000080,Scotland,1162,49.9,33.5,1162,0.0,433.0,649.0
-Edinburgh South West,S14000081,Scotland,1591,57.7,37.3,1591,0.0,221.0,649.0
-Edinburgh West,S14000082,Scotland,1274,54.2,39.6,1274,0.0,316.0,649.0
-Edmonton and Winchmore Hill,E14001221,England,3686,42.9,27.4,4109,10.3,577.0,649.0
-Ellesmere Port and Bromborough,E14001222,England,1401,51.1,35.6,1555,9.9,397.0,649.0
-Eltham and Chislehurst,E14001223,England,2354,49.9,34.1,2354,0.0,430.0,649.0
-Ely and East Cambridgeshire,E14001224,England,1260,61.4,44.0,1621,22.3,96.0,649.0
-Enfield North,E14001225,England,3552,46.2,30.4,3552,0.0,521.0,649.0
-Epping Forest,E14001226,England,3170,58.9,39.5,3170,0.0,186.0,649.0
-Epsom and Ewell,E14001227,England,1959,62.8,44.3,1959,0.0,61.0,649.0
-Erewash,E14001228,England,1096,56.4,40.6,1459,24.9,258.0,649.0
-Erith and Thamesmead,E14001229,England,3951,38.6,22.1,3951,0.0,624.0,649.0
-Esher and Walton,E14001230,England,1772,57.3,39.3,1772,0.0,231.0,649.0
-Exeter,E14001231,England,1409,54.5,38.8,1592,11.5,307.0,649.0
-Exmouth and Exeter East,E14001232,England,1264,61.1,42.4,1264,0.0,106.0,649.0
-Falkirk,S14000083,Scotland,1001,49.3,34.0,1001,0.0,445.0,649.0
-Fareham and Waterlooville,E14001233,England,1481,60.6,42.8,1997,25.8,123.0,649.0
-Farnham and Bordon,E14001234,England,1606,62.3,43.2,1606,0.0,73.0,649.0
-Faversham and Mid Kent,E14001235,England,1415,57.2,39.7,1415,0.0,235.0,649.0
-Feltham and Heston,E14001236,England,4106,42.8,29.3,4106,0.0,578.0,649.0
-Fermanagh and South Tyrone,N05000007,Northern Ireland,924,70.6,50.6,924,0.0,2.0,649.0
-Filton and Bradley Stoke,E14001237,England,1684,59.0,41.4,1684,0.0,180.0,649.0
-Finchley and Golders Green,E14001238,England,5731,58.7,40.3,7500,23.6,196.0,649.0
-Folkestone and Hythe,E14001239,England,1258,51.0,34.9,1475,14.7,399.0,649.0
-Forest of Dean,E14001240,England,1073,60.1,41.8,1073,0.0,138.0,649.0
-Foyle,N05000008,Northern Ireland,892,58.3,42.3,892,0.0,207.0,649.0
-Frome and East Somerset,E14001241,England,1101,61.7,44.7,1101,0.0,91.0,649.0
-Fylde,E14001242,England,1666,60.2,42.3,1908,12.7,134.0,649.0
-Gainsborough,E14001243,England,1159,58.2,39.3,1159,0.0,208.0,649.0
-Gateshead Central and Whickham,E14001244,England,1544,53.2,36.9,1544,0.0,336.0,649.0
-Gedling,E14001245,England,1236,56.9,38.8,1236,0.0,243.0,649.0
-Gillingham and Rainham,E14001246,England,1534,47.0,31.0,1745,12.1,491.0,649.0
-Glasgow East,S14000084,Scotland,2273,44.9,30.4,2528,10.1,547.0,649.0
-Glasgow North,S14000085,Scotland,4578,57.7,37.9,6545,30.1,222.0,649.0
-Glasgow North East,S14000086,Scotland,1089,37.0,24.9,1089,0.0,635.0,649.0
-Glasgow South,S14000087,Scotland,1232,42.7,28.2,1232,0.0,579.0,649.0
-Glasgow South West,S14000088,Scotland,2028,45.3,29.3,2028,0.0,540.0,649.0
-Glasgow West,S14000089,Scotland,1000,43.5,28.6,1000,0.0,569.0,649.0
-Glastonbury and Somerton,E14001247,England,901,59.6,40.3,901,0.0,163.0,649.0
-Glenrothes and Mid Fife,S14000090,Scotland,755,44.4,29.3,755,0.0,556.0,649.0
-Gloucester,E14001248,England,1781,52.6,36.2,1781,0.0,355.0,649.0
-Godalming and Ash,E14001249,England,1363,61.0,41.6,1363,0.0,109.0,649.0
-Goole and Pocklington,E14001250,England,1244,57.0,40.1,1244,0.0,241.0,649.0
-Gordon and Buchan,S14000091,Scotland,845,63.0,45.9,845,0.0,59.0,649.0
-Gorton and Denton,E14001251,England,3313,40.8,26.8,3313,0.0,602.0,649.0
-Gosport,E14001252,England,807,50.8,34.4,807,0.0,404.0,649.0
-Gower,W07000097,Wales,1027,56.3,38.4,1027,0.0,264.0,649.0
-Grantham and Bourne,E14001253,England,1206,56.0,37.1,1582,23.8,273.0,649.0
-Gravesham,E14001254,England,2614,47.8,32.0,2614,0.0,476.0,649.0
-Great Grimsby and Cleethorpes,E14001255,England,1846,43.4,27.5,2682,31.2,571.0,649.0
-Great Yarmouth,E14001256,England,1246,39.6,25.7,1246,0.0,615.0,649.0
-Greenwich and Woolwich,E14001257,England,3969,41.6,25.2,4374,9.3,591.0,649.0
-Guildford,E14001258,England,1611,61.8,42.5,1611,0.0,86.0,649.0
-Hackney North and Stoke Newington,E14001259,England,3940,53.6,39.4,4450,11.5,325.0,649.0
-Hackney South and Shoreditch,E14001260,England,5460,46.0,31.9,41484,86.8,527.0,649.0
-Halesowen,E14001261,England,1515,51.6,34.1,1721,12.0,381.0,649.0
-Halifax,E14001262,England,1974,50.9,36.5,2370,16.7,402.0,649.0
-Hamble Valley,E14001263,England,1648,59.0,43.1,1648,0.0,181.0,649.0
-Hamilton and Clyde Valley,S14000092,Scotland,1498,54.6,37.4,1498,0.0,305.0,649.0
-Hammersmith and Chiswick,E14001264,England,4162,53.0,35.8,8653,51.9,339.0,649.0
-Hampstead and Highgate,E14001265,England,3299,54.3,35.2,3528,6.5,311.0,649.0
-"Harborough, Oadby and Wigston",E14001266,England,1807,57.1,40.1,2317,22.0,236.0,649.0
-Harlow,E14001267,England,2397,51.5,35.4,3036,21.0,385.0,649.0
-Harpenden and Berkhamsted,E14001268,England,1824,64.2,47.5,1824,0.0,31.0,649.0
-Harrogate and Knaresborough,E14001269,England,1725,57.0,38.6,2391,27.9,242.0,649.0
-Harrow East,E14001270,England,4760,53.0,36.4,5202,8.5,340.0,649.0
-Harrow West,E14001271,England,6085,56.1,38.8,6114,0.5,269.0,649.0
-Hartlepool,E14001272,England,1068,46.8,32.0,1068,0.0,495.0,649.0
-Harwich and North Essex,E14001273,England,1494,59.0,40.4,1494,0.0,182.0,649.0
-Hastings and Rye,E14001274,England,1332,53.5,37.5,1332,0.0,328.0,649.0
-Havant,E14001275,England,1003,52.7,35.8,1003,0.0,349.0,649.0
-Hayes and Harlington,E14001276,England,4752,42.3,28.1,4752,0.0,582.0,649.0
-Hazel Grove,E14001277,England,1152,53.5,38.2,1152,0.0,329.0,649.0
-Hemel Hempstead,E14001278,England,2254,52.0,34.1,2254,0.0,369.0,649.0
-Hendon,E14001279,England,4901,49.6,33.5,4901,0.0,440.0,649.0
-Henley and Thame,E14001280,England,1448,65.4,48.1,1448,0.0,20.0,649.0
-Hereford and South Herefordshire,E14001281,England,1140,63.5,47.3,1140,0.0,45.0,649.0
-Herne Bay and Sandwich,E14001282,England,1309,56.0,36.4,1309,0.0,274.0,649.0
-Hertford and Stortford,E14001283,England,2073,63.4,43.8,2073,0.0,48.0,649.0
-Hertsmere,E14001284,England,3643,62.7,42.7,3643,0.0,65.0,649.0
-Hexham,E14001285,England,1043,64.1,46.7,1043,0.0,33.0,649.0
-Heywood and Middleton North,E14001286,England,1869,45.6,31.6,2040,8.4,533.0,649.0
-High Peak,E14001287,England,1072,60.4,43.8,1072,0.0,128.0,649.0
-Hinckley and Bosworth,E14001288,England,1278,55.5,34.4,1278,0.0,284.0,649.0
-Hitchin,E14001289,England,1633,62.2,43.0,1633,0.0,76.0,649.0
-Holborn and St Pancras,E14001290,England,8710,55.9,37.7,68486,87.3,275.0,649.0
-Honiton and Sidmouth,E14001291,England,895,65.4,47.9,895,0.0,21.0,649.0
-Hornchurch and Upminster,E14001292,England,2517,56.1,38.6,2517,0.0,270.0,649.0
-Hornsey and Friern Barnet,E14001293,England,2506,50.2,31.9,2835,11.6,420.0,649.0
-Horsham,E14001294,England,1457,61.4,42.6,1457,0.0,97.0,649.0
-Houghton and Sunderland South,E14001295,England,846,49.4,35.2,846,0.0,443.0,649.0
-Hove and Portslade,E14001296,England,2270,58.7,41.5,2270,0.0,197.0,649.0
-Huddersfield,E14001297,England,3019,47.9,32.6,3487,13.4,469.0,649.0
-Huntingdon,E14001298,England,1539,59.6,40.0,1539,0.0,164.0,649.0
-Hyndburn,E14001299,England,1420,46.7,31.3,1433,0.9,500.0,649.0
-Ilford North,E14001300,England,6387,51.5,35.3,6387,0.0,386.0,649.0
-Ilford South,E14001301,England,6686,41.3,26.3,6800,1.7,595.0,649.0
-Inverclyde and Renfrewshire West,S14000093,Scotland,843,51.6,33.8,843,0.0,384.0,649.0
-"Inverness, Skye and West Ross-shire",S14000094,Scotland,1121,59.6,43.6,1121,0.0,166.0,649.0
-Ipswich,E14001302,England,2482,40.8,27.8,2970,16.4,603.0,649.0
-Isle of Wight East,E14001303,England,642,58.6,42.1,642,0.0,200.0,649.0
-Isle of Wight West,E14001304,England,679,62.6,45.5,679,0.0,67.0,649.0
-Islington North,E14001305,England,2909,43.6,27.5,3197,9.0,565.0,649.0
-Islington South and Finsbury,E14001306,England,7084,48.7,32.2,34897,79.7,457.0,649.0
-Jarrow and Gateshead East,E14001307,England,964,51.1,34.8,964,0.0,398.0,649.0
-Keighley and Ilkley,E14001308,England,1379,54.6,38.4,1379,0.0,303.0,649.0
-Kenilworth and Southam,E14001309,England,1384,62.6,44.1,1583,12.6,68.0,649.0
-Kensington and Bayswater,E14001310,England,5431,46.5,29.8,5910,8.1,510.0,649.0
-Kettering,E14001311,England,1715,51.8,35.6,1715,0.0,373.0,649.0
-Kilmarnock and Loudoun,S14000110,Scotland,1026,51.9,35.7,1026,0.0,372.0,649.0
-Kingston and Surbiton,E14001312,England,2816,55.9,38.5,2816,0.0,276.0,649.0
-Kingston upon Hull East,E14001313,England,1042,40.1,29.0,1042,0.0,610.0,649.0
-Kingston upon Hull North and Cottingham,E14001314,England,1780,36.5,23.9,1780,0.0,636.0,649.0
-Kingston upon Hull West and Haltemprice,E14001315,England,2084,47.9,34.0,2084,0.0,470.0,649.0
-Kingswinford and South Staffordshire,E14001316,England,1112,62.3,45.1,1112,0.0,74.0,649.0
-Knowsley,E14001317,England,1221,40.4,26.9,1221,0.0,609.0,649.0
-Lagan Valley,N05000009,Northern Ireland,942,64.8,45.3,942,0.0,24.0,649.0
-Lancaster and Wyre,E14001318,England,1325,51.7,36.8,1325,0.0,378.0,649.0
-Leeds Central and Headingley,E14001319,England,2632,50.4,34.4,2883,8.7,416.0,649.0
-Leeds East,E14001320,England,2967,39.5,25.9,3391,12.5,617.0,649.0
-Leeds North East,E14001321,England,1857,48.8,33.1,1857,0.0,456.0,649.0
-Leeds North West,E14001322,England,1513,65.8,48.2,1682,10.0,13.0,649.0
-Leeds South,E14001323,England,3161,37.6,23.3,3473,9.0,631.0,649.0
-Leeds South West and Morley,E14001324,England,1582,54.1,38.2,1582,0.0,317.0,649.0
-Leeds West and Pudsey,E14001325,England,1550,50.2,32.5,1550,0.0,421.0,649.0
-Leicester East,E14001326,England,3123,50.5,35.2,3123,0.0,412.0,649.0
-Leicester South,E14001327,England,3968,46.3,31.0,3968,0.0,518.0,649.0
-Leicester West,E14001328,England,2913,37.0,23.1,2914,0.0,634.0,649.0
-Leigh and Atherton,E14001329,England,1718,47.1,32.7,1718,0.0,489.0,649.0
-Lewes,E14001330,England,1275,59.4,41.2,1275,0.0,171.0,649.0
-Lewisham East,E14001331,England,2897,36.5,22.3,2897,0.0,637.0,649.0
-Lewisham North,E14001332,England,2805,40.1,24.2,2805,0.0,611.0,649.0
-Lewisham West and East Dulwich,E14001333,England,1828,44.4,28.1,1828,0.0,551.0,649.0
-Leyton and Wanstead,E14001334,England,3960,44.4,29.3,3960,0.0,552.0,649.0
-Lichfield,E14001335,England,1550,58.8,39.5,1743,11.1,191.0,649.0
-Lincoln,E14001336,England,1412,52.9,38.6,1412,0.0,344.0,649.0
-Liverpool Garston,E14001337,England,1433,50.6,34.1,1829,21.7,408.0,649.0
-Liverpool Riverside,E14001338,England,5618,44.4,27.9,5822,3.5,553.0,649.0
-Liverpool Walton,E14001339,England,1335,33.4,21.6,1335,0.0,646.0,649.0
-Liverpool Wavertree,E14001340,England,2389,33.7,20.6,2624,9.0,645.0,649.0
-Liverpool West Derby,E14001341,England,1376,34.4,22.5,1376,0.0,642.0,649.0
-Livingston,S14000095,Scotland,1101,50.8,35.1,1101,0.0,407.0,649.0
-Llanelli,W07000098,Wales,811,50.4,34.6,811,0.0,417.0,649.0
-Lothian East,S14000096,Scotland,725,60.8,45.4,725,0.0,117.0,649.0
-Loughborough,E14001342,England,1462,57.7,42.1,1462,0.0,217.0,649.0
-Louth and Horncastle,E14001343,England,872,60.4,42.7,872,0.0,129.0,649.0
-Lowestoft,E14001344,England,865,53.6,38.6,865,0.0,326.0,649.0
-Luton North,E14001345,England,2841,41.4,27.0,2841,0.0,592.0,649.0
-Luton South and South Bedfordshire,E14001346,England,5616,36.4,23.6,5616,0.0,638.0,649.0
-Macclesfield,E14001347,England,1536,60.0,42.3,1536,0.0,145.0,649.0
-Maidenhead,E14001348,England,2048,56.9,39.3,2048,0.0,244.0,649.0
-Maidstone and Malling,E14001349,England,2601,56.8,37.9,2601,0.0,248.0,649.0
-Makerfield,E14001350,England,1105,46.5,31.1,1202,8.1,511.0,649.0
-Maldon,E14001351,England,1727,60.7,38.9,1727,0.0,118.0,649.0
-Manchester Central,E14001352,England,8589,51.6,33.2,10924,21.4,382.0,649.0
-Manchester Rusholme,E14001353,England,3566,37.4,23.3,3856,7.5,632.0,649.0
-Manchester Withington,E14001354,England,2036,49.8,31.1,2275,10.5,434.0,649.0
-Mansfield,E14001355,England,1577,43.6,30.8,1909,17.4,566.0,649.0
-Melksham and Devizes,E14001356,England,936,62.5,45.2,936,0.0,70.0,649.0
-Melton and Syston,E14001357,England,1225,58.7,40.7,1225,0.0,198.0,649.0
-Meriden and Solihull East,E14001358,England,1493,56.5,39.4,1493,0.0,255.0,649.0
-Merthyr Tydfil and Aberdare,W07000099,Wales,871,46.8,32.0,871,0.0,497.0,649.0
-Mid Bedfordshire,E14001359,England,1516,60.0,42.7,1516,0.0,146.0,649.0
-Mid Buckinghamshire,E14001360,England,1393,63.3,42.6,1393,0.0,52.0,649.0
-Mid Cheshire,E14001361,England,1068,51.2,33.1,1068,0.0,392.0,649.0
-Mid Derbyshire,E14001362,England,979,59.8,46.0,979,0.0,156.0,649.0
-Mid Dorset and North Poole,E14001363,England,1949,37.9,26.1,4336,55.1,630.0,649.0
-Mid Dunbartonshire,S14000097,Scotland,973,58.0,41.6,973,0.0,211.0,649.0
-Mid Leicestershire,E14001364,England,1557,57.4,38.0,1557,0.0,228.0,649.0
-Mid Norfolk,E14001365,England,914,63.8,46.9,914,0.0,42.0,649.0
-Mid Sussex,E14001366,England,1478,63.2,45.1,1478,0.0,54.0,649.0
-Mid Ulster,N05000010,Northern Ireland,850,69.3,49.6,850,0.0,4.0,649.0
-Mid and South Pembrokeshire,W07000100,Wales,1148,57.9,37.5,1148,0.0,214.0,649.0
-Middlesbrough South and East Cleveland,E14001368,England,887,47.9,33.4,887,0.0,471.0,649.0
-Middlesbrough and Thornaby East,E14001367,England,2943,37.4,25.0,2943,0.0,633.0,649.0
-Midlothian,S14000045,Scotland,1020,53.7,38.7,1020,0.0,324.0,649.0
-Milton Keynes Central,E14001369,England,3519,51.8,32.7,3519,0.0,374.0,649.0
-Milton Keynes North,E14001370,England,2484,55.0,38.1,2524,1.6,298.0,649.0
-Mitcham and Morden,E14001371,England,3151,45.5,29.5,3274,3.8,534.0,649.0
-Monmouthshire,W07000101,Wales,1076,63.4,42.8,1076,0.0,51.0,649.0
-Montgomeryshire and Glyndwr,W07000102,Wales,803,59.8,40.7,803,0.0,159.0,649.0
-"Moray West, Nairn and Strathspey",S14000098,Scotland,849,61.4,45.6,849,0.0,98.0,649.0
-Morecambe and Lunesdale,E14001372,England,1150,58.2,40.4,1150,0.0,209.0,649.0
-"Motherwell, Wishaw and Carluke",S14000099,Scotland,1356,46.3,32.3,1356,0.0,519.0,649.0
-Na h-Eileanan an Iar,S14000027,Scotland,168,,,168,0.0,,
-Neath and Swansea East,W07000103,Wales,1366,56.5,39.8,1366,0.0,257.0,649.0
-New Forest East,E14001373,England,962,59.4,42.4,962,0.0,172.0,649.0
-New Forest West,E14001374,England,1139,66.6,41.4,1139,0.0,9.0,649.0
-Newark,E14001375,England,1327,60.4,40.8,1327,0.0,130.0,649.0
-Newbury,E14001376,England,1455,60.1,43.1,1455,0.0,139.0,649.0
-Newcastle upon Tyne Central and West,E14001377,England,3112,43.3,28.2,3112,0.0,572.0,649.0
-Newcastle upon Tyne East and Wallsend,E14001378,England,1391,44.4,30.9,1391,0.0,554.0,649.0
-Newcastle upon Tyne North,E14001379,England,1539,57.9,38.5,1539,0.0,212.0,649.0
-Newcastle-under-Lyme,E14001380,England,1291,55.1,37.9,1291,0.0,295.0,649.0
-Newport East,W07000104,Wales,1916,45.2,30.1,1916,0.0,543.0,649.0
-Newport West and Islwyn,W07000105,Wales,1149,53.8,35.5,1149,0.0,321.0,649.0
-Newry and Armagh,N05000011,Northern Ireland,1302,61.1,42.9,1302,0.0,107.0,649.0
-Newton Abbot,E14001381,England,947,66.4,46.6,947,0.0,10.0,649.0
-Newton Aycliffe and Spennymoor,E14001382,England,1038,55.5,36.2,1038,0.0,285.0,649.0
-Normanton and Hemsworth,E14001383,England,981,46.9,32.2,981,0.0,493.0,649.0
-North Antrim,N05000012,Northern Ireland,663,55.4,37.7,663,0.0,286.0,649.0
-North Ayrshire and Arran,S14000048,Scotland,775,47.4,32.6,775,0.0,481.0,649.0
-North Bedfordshire,E14001384,England,1554,58.9,39.2,1554,0.0,187.0,649.0
-North Cornwall,E14001385,England,878,62.0,44.0,878,0.0,81.0,649.0
-North Cotswolds,E14001386,England,1267,64.2,44.1,1267,0.0,32.0,649.0
-North Devon,E14001387,England,992,61.2,44.9,992,0.0,104.0,649.0
-North Dorset,E14001388,England,862,62.1,44.0,862,0.0,78.0,649.0
-North Down,N05000013,Northern Ireland,731,60.5,43.6,731,0.0,127.0,649.0
-North Durham,E14001389,England,850,55.1,38.7,850,0.0,296.0,649.0
-North East Cambridgeshire,E14001390,England,1275,54.8,38.5,1275,0.0,300.0,649.0
-North East Derbyshire,E14001391,England,899,58.8,40.8,899,0.0,192.0,649.0
-North East Fife,S14000100,Scotland,641,59.0,44.1,641,0.0,184.0,649.0
-North East Hampshire,E14001392,England,1340,60.5,42.2,1340,0.0,125.0,649.0
-North East Hertfordshire,E14001393,England,1479,58.4,41.0,1479,0.0,203.0,649.0
-North East Somerset and Hanham,E14001394,England,1126,61.9,42.5,1126,0.0,85.0,649.0
-North Herefordshire,E14001395,England,1320,52.7,34.9,2884,54.2,350.0,649.0
-North Norfolk,E14001396,England,680,59.9,43.2,680,0.0,151.0,649.0
-North Northumberland,E14001397,England,889,61.8,45.0,889,0.0,87.0,649.0
-North Shropshire,E14001398,England,1002,59.5,41.2,1002,0.0,167.0,649.0
-North Somerset,E14001399,England,1283,57.8,41.3,1283,0.0,216.0,649.0
-North Warwickshire and Bedworth,E14001400,England,1302,49.3,33.9,1302,0.0,444.0,649.0
-North West Cambridgeshire,E14001401,England,2320,54.3,36.4,2320,0.0,312.0,649.0
-North West Essex,E14001402,England,1866,60.0,42.4,1866,0.0,147.0,649.0
-North West Hampshire,E14001403,England,1299,56.3,38.8,1299,0.0,261.0,649.0
-North West Leicestershire,E14001404,England,1310,61.8,42.7,1310,0.0,88.0,649.0
-North West Norfolk,E14001405,England,1068,59.0,39.2,1068,0.0,183.0,649.0
-Northampton North,E14001406,England,4006,40.6,24.9,4006,0.0,605.0,649.0
-Northampton South,E14001407,England,2423,52.2,35.2,2423,0.0,362.0,649.0
-Norwich North,E14001408,England,1272,58.6,43.5,1272,0.0,201.0,649.0
-Norwich South,E14001409,England,2594,62.8,37.0,2594,0.0,62.0,649.0
-Nottingham East,E14001410,England,3893,50.0,32.2,3893,0.0,427.0,649.0
-Nottingham North and Kimberley,E14001411,England,1584,41.4,26.2,1584,0.0,593.0,649.0
-Nottingham South,E14001412,England,1646,43.5,29.6,1646,0.0,567.0,649.0
-Nuneaton,E14001413,England,1461,47.7,33.0,1621,9.9,477.0,649.0
-Old Bexley and Sidcup,E14001414,England,1963,57.5,40.0,2295,14.5,225.0,649.0
-Oldham East and Saddleworth,E14001415,England,2401,42.4,29.2,2401,0.0,580.0,649.0
-"Oldham West, Chadderton and Royton",E14001416,England,2634,46.6,31.8,2634,0.0,503.0,649.0
-Orkney and Shetland,S14000051,Scotland,386,72.8,58.8,386,0.0,1.0,649.0
-Orpington,E14001417,England,1954,52.3,34.1,1954,0.0,359.0,649.0
-Ossett and Denby Dale,E14001418,England,1276,60.4,42.1,1276,0.0,131.0,649.0
-Oxford East,E14001419,England,1505,46.6,29.4,1505,0.0,504.0,649.0
-Oxford West and Abingdon,E14001420,England,1395,58.3,41.4,1395,0.0,206.0,649.0
-Paisley and Renfrewshire North,S14000101,Scotland,1215,47.2,32.3,1215,0.0,485.0,649.0
-Paisley and Renfrewshire South,S14000102,Scotland,1062,51.8,35.3,1062,0.0,376.0,649.0
-Peckham,E14001421,England,2953,38.2,23.7,2953,0.0,628.0,649.0
-Pendle and Clitheroe,E14001422,England,1873,46.1,31.7,1907,1.8,524.0,649.0
-Penistone and Stocksbridge,E14001423,England,1016,49.0,34.4,1016,0.0,451.0,649.0
-Penrith and Solway,E14001424,England,916,63.5,44.0,916,0.0,46.0,649.0
-Perth and Kinross-shire,S14000103,Scotland,929,59.2,43.8,929,0.0,178.0,649.0
-Peterborough,E14001425,England,3411,39.1,24.9,3411,0.0,621.0,649.0
-Plymouth Moor View,E14001426,England,775,46.8,33.3,775,0.0,496.0,649.0
-Plymouth Sutton and Devonport,E14001427,England,1738,49.7,33.4,1738,0.0,436.0,649.0
-"Pontefract, Castleford and Knottingley",E14001428,England,1025,48.7,32.7,1025,0.0,458.0,649.0
-Pontypridd,W07000106,Wales,1142,50.0,34.2,1179,3.1,428.0,649.0
-Poole,E14001429,England,2038,57.5,36.9,2038,0.0,226.0,649.0
-Poplar and Limehouse,E14001430,England,6590,43.7,26.8,7898,16.6,563.0,649.0
-Portsmouth North,E14001431,England,1853,55.2,39.7,1853,0.0,292.0,649.0
-Portsmouth South,E14001432,England,1971,41.8,26.2,1971,0.0,587.0,649.0
-Preston,E14001433,England,3152,44.6,27.9,3152,0.0,550.0,649.0
-Putney,E14001434,England,2409,48.3,31.5,2409,0.0,463.0,649.0
-Queen's Park and Maida Vale,E14001435,England,3837,39.5,24.8,3837,0.0,618.0,649.0
-Rawmarsh and Conisbrough,E14001436,England,1244,53.2,36.3,1244,0.0,337.0,649.0
-Rayleigh and Wickford,E14001437,England,1659,57.7,38.5,1659,0.0,218.0,649.0
-Reading Central,E14001438,England,2525,52.7,34.7,2525,0.0,351.0,649.0
-Reading West and Mid Berkshire,E14001439,England,1191,57.9,41.4,1191,0.0,213.0,649.0
-Redcar,E14001440,England,1056,44.0,30.0,1056,0.0,561.0,649.0
-Redditch,E14001441,England,1561,49.9,35.2,1561,0.0,431.0,649.0
-Reigate,E14001442,England,1882,59.9,42.5,1882,0.0,152.0,649.0
-Rhondda and Ogmore,W07000107,Wales,808,44.2,27.6,808,0.0,560.0,649.0
-Ribble Valley,E14001443,England,1653,61.3,44.0,1653,0.0,99.0,649.0
-Richmond Park,E14001445,England,2394,56.3,37.8,2394,0.0,262.0,649.0
-Richmond and Northallerton,E14001444,England,939,60.1,42.8,1385,32.2,140.0,649.0
-Rochdale,E14001446,England,2024,46.4,31.3,2024,0.0,513.0,649.0
-Rochester and Strood,E14001447,England,2440,56.7,38.0,2440,0.0,251.0,649.0
-Romford,E14001448,England,3150,51.0,34.7,3150,0.0,400.0,649.0
-Romsey and Southampton North,E14001449,England,1374,59.5,43.6,1374,0.0,168.0,649.0
-Rossendale and Darwen,E14001450,England,1530,52.6,35.7,1530,0.0,356.0,649.0
-Rother Valley,E14001451,England,938,48.7,35.0,938,0.0,459.0,649.0
-Rotherham,E14001452,England,1718,51.0,35.8,1718,0.0,401.0,649.0
-Rugby,E14001453,England,1875,56.3,38.7,1875,0.0,263.0,649.0
-"Ruislip, Northwood and Pinner",E14001454,England,3169,61.8,43.2,6651,52.4,89.0,649.0
-Runcorn and Helsby,E14001455,England,1078,52.1,35.9,1078,0.0,366.0,649.0
-Runnymede and Weybridge,E14001456,England,2449,59.4,39.9,2650,7.6,173.0,649.0
-Rushcliffe,E14001457,England,1430,60.4,43.8,1430,0.0,132.0,649.0
-Rutherglen,S14000104,Scotland,1192,46.4,31.5,1192,0.0,515.0,649.0
-Rutland and Stamford,E14001458,England,1273,63.9,44.3,1273,0.0,39.0,649.0
-Salford,E14001459,England,3907,45.8,30.9,4106,4.8,532.0,649.0
-Salisbury,E14001460,England,1258,65.6,44.6,1258,0.0,16.0,649.0
-Scarborough and Whitby,E14001461,England,1013,55.1,42.6,1013,0.0,297.0,649.0
-Scunthorpe,E14001462,England,1535,43.5,30.2,1535,0.0,568.0,649.0
-Sefton Central,E14001463,England,1072,52.3,37.4,1072,0.0,360.0,649.0
-Selby,E14001464,England,1150,56.7,39.3,1150,0.0,252.0,649.0
-Sevenoaks,E14001465,England,2030,62.4,43.0,2030,0.0,72.0,649.0
-Sheffield Brightside and Hillsborough,E14001466,England,1896,46.7,29.6,1896,0.0,501.0,649.0
-Sheffield Central,E14001467,England,2322,49.9,33.9,2509,7.5,432.0,649.0
-Sheffield Hallam,E14001468,England,912,63.4,46.1,912,0.0,49.0,649.0
-Sheffield Heeley,E14001469,England,1299,45.1,30.2,1299,0.0,544.0,649.0
-Sheffield South East,E14001470,England,1821,50.5,32.7,1821,0.0,413.0,649.0
-Sherwood Forest,E14001471,England,1099,51.4,34.1,1099,0.0,390.0,649.0
-Shipley,E14001472,England,1303,57.3,39.9,1303,0.0,232.0,649.0
-Shrewsbury,E14001473,England,1253,61.3,40.5,1253,0.0,100.0,649.0
-Sittingbourne and Sheppey,E14001474,England,1483,53.5,37.2,1483,0.0,330.0,649.0
-Skipton and Ripon,E14001475,England,1237,67.0,48.1,1237,0.0,6.0,649.0
-Sleaford and North Hykeham,E14001476,England,968,56.1,38.2,968,0.0,271.0,649.0
-Slough,E14001477,England,4597,46.0,30.0,4597,0.0,528.0,649.0
-Smethwick,E14001478,England,3503,35.8,22.4,3503,0.0,639.0,649.0
-Solihull West and Shirley,E14001479,England,2059,56.9,38.0,2418,14.8,245.0,649.0
-South Antrim,N05000014,Northern Ireland,785,59.9,40.9,785,0.0,153.0,649.0
-South Basildon and East Thurrock,E14001480,England,1917,49.7,33.2,1917,0.0,437.0,649.0
-South Cambridgeshire,E14001481,England,1396,64.3,46.4,1396,0.0,29.0,649.0
-South Cotswolds,E14001482,England,1417,63.2,43.4,1417,0.0,55.0,649.0
-South Derbyshire,E14001483,England,1129,55.7,36.4,1519,25.7,280.0,649.0
-South Devon,E14001484,England,879,63.9,45.3,879,0.0,40.0,649.0
-South Dorset,E14001485,England,924,56.4,41.6,924,0.0,259.0,649.0
-South Down,N05000015,Northern Ireland,735,66.3,49.9,947,22.4,11.0,649.0
-South East Cornwall,E14001486,England,925,60.0,42.8,925,0.0,148.0,649.0
-South Holland and The Deepings,E14001487,England,1455,55.3,39.5,1752,17.0,291.0,649.0
-South Leicestershire,E14001488,England,1508,62.7,44.4,1508,0.0,66.0,649.0
-South Norfolk,E14001489,England,1006,63.8,46.2,1006,0.0,43.0,649.0
-South Northamptonshire,E14001490,England,1656,63.4,44.3,1656,0.0,50.0,649.0
-South Ribble,E14001491,England,1273,57.6,37.8,1273,0.0,224.0,649.0
-South Shields,E14001492,England,1016,46.1,29.6,1016,0.0,525.0,649.0
-South Shropshire,E14001493,England,1077,58.8,42.2,1077,0.0,193.0,649.0
-South Suffolk,E14001494,England,1097,59.3,42.1,1097,0.0,175.0,649.0
-South West Devon,E14001495,England,846,57.4,41.1,846,0.0,229.0,649.0
-South West Hertfordshire,E14001496,England,2310,59.3,43.1,2310,0.0,176.0,649.0
-South West Norfolk,E14001497,England,948,56.9,37.6,948,0.0,246.0,649.0
-South West Wiltshire,E14001498,England,925,54.2,37.3,925,0.0,314.0,649.0
-Southampton Itchen,E14001499,England,1826,46.4,30.8,1826,0.0,514.0,649.0
-Southampton Test,E14001500,England,2240,44.8,29.2,2240,0.0,548.0,649.0
-Southend East and Rochford,E14001501,England,2338,54.7,37.3,2338,0.0,302.0,649.0
-Southend West and Leigh,E14001502,England,2481,59.5,38.3,2630,5.7,169.0,649.0
-Southgate and Wood Green,E14001503,England,5352,49.2,32.6,7477,28.4,446.0,649.0
-Southport,E14001504,England,1994,41.4,26.6,1994,0.0,594.0,649.0
-Spelthorne,E14001505,England,2188,52.2,37.2,2188,0.0,363.0,649.0
-Spen Valley,E14001506,England,1441,52.9,34.1,1441,0.0,345.0,649.0
-St Albans,E14001507,England,2072,60.0,40.0,2286,9.4,149.0,649.0
-St Austell and Newquay,E14001508,England,1096,59.7,44.4,1096,0.0,161.0,649.0
-St Helens North,E14001509,England,1092,45.3,30.3,1092,0.0,539.0,649.0
-St Helens South and Whiston,E14001510,England,1248,49.7,35.7,1248,0.0,438.0,649.0
-St Ives,E14001511,England,814,60.9,41.8,814,0.0,115.0,649.0
-St Neots and Mid Cambridgeshire,E14001512,England,1386,57.5,38.4,1386,0.0,227.0,649.0
-Stafford,E14001513,England,1132,54.2,35.9,1132,0.0,315.0,649.0
-Staffordshire Moorlands,E14001514,England,668,59.1,44.3,668,0.0,179.0,649.0
-Stalybridge and Hyde,E14001515,England,1317,50.2,34.4,1317,0.0,422.0,649.0
-Stevenage,E14001516,England,1864,53.5,36.5,2061,9.6,331.0,649.0
-Stirling and Strathallan,S14000105,Scotland,1126,57.7,42.2,1126,0.0,223.0,649.0
-Stockport,E14001517,England,2409,54.4,36.9,2409,0.0,308.0,649.0
-Stockton North,E14001518,England,1874,55.8,35.7,2036,8.0,278.0,649.0
-Stockton West,E14001519,England,1128,53.5,38.8,1128,0.0,332.0,649.0
-Stoke-on-Trent Central,E14001520,England,2370,39.3,24.0,2370,0.0,620.0,649.0
-Stoke-on-Trent North,E14001521,England,1420,38.5,25.4,1420,0.0,625.0,649.0
-Stoke-on-Trent South,E14001522,England,1015,47.7,32.5,1015,0.0,478.0,649.0
-"Stone, Great Wyrley and Penkridge",E14001523,England,1176,61.5,41.2,1445,18.6,94.0,649.0
-Stourbridge,E14001524,England,1762,53.0,37.1,2254,21.8,341.0,649.0
-Strangford,N05000016,Northern Ireland,686,55.7,39.9,686,0.0,281.0,649.0
-Stratford and Bow,E14001525,England,5189,39.7,25.3,5191,0.0,614.0,649.0
-Stratford-on-Avon,E14001526,England,1648,62.0,44.2,2400,31.3,82.0,649.0
-Streatham and Croydon North,E14001527,England,3169,46.2,30.0,3169,0.0,522.0,649.0
-Stretford and Urmston,E14001528,England,2131,49.0,32.4,2131,0.0,452.0,649.0
-Stroud,E14001529,England,1053,64.1,47.3,1053,0.0,34.0,649.0
-Suffolk Coastal,E14001530,England,1019,56.5,38.6,1019,0.0,256.0,649.0
-Sunderland Central,E14001531,England,1510,43.1,29.9,1510,0.0,575.0,649.0
-Surrey Heath,E14001532,England,1610,61.3,42.9,1610,0.0,101.0,649.0
-Sussex Weald,E14001533,England,1103,62.1,44.4,1267,12.9,79.0,649.0
-Sutton Coldfield,E14001535,England,1879,60.1,38.9,2445,23.1,141.0,649.0
-Sutton and Cheam,E14001534,England,2128,58.4,41.1,2128,0.0,204.0,649.0
-Swansea West,W07000108,Wales,1533,50.6,29.8,1533,0.0,410.0,649.0
-Swindon North,E14001536,England,1318,49.5,33.4,1318,0.0,441.0,649.0
-Swindon South,E14001537,England,1881,46.6,31.6,1881,0.0,505.0,649.0
-Tamworth,E14001538,England,1443,53.6,37.1,1443,0.0,327.0,649.0
-Tatton,E14001539,England,2561,65.5,46.0,2561,0.0,17.0,649.0
-Taunton and Wellington,E14001540,England,1813,55.6,40.0,1813,0.0,282.0,649.0
-Telford,E14001541,England,1549,48.1,31.0,1549,0.0,466.0,649.0
-Tewkesbury,E14001542,England,1155,57.7,42.4,1155,0.0,219.0,649.0
-The Wrekin,E14001543,England,1333,50.6,35.0,1333,0.0,409.0,649.0
-Thirsk and Malton,E14001544,England,952,63.0,43.5,952,0.0,58.0,649.0
-Thornbury and Yate,E14001545,England,1136,64.3,47.1,1136,0.0,30.0,649.0
-Thurrock,E14001546,England,3568,44.8,28.8,3568,0.0,549.0,649.0
-Tipton and Wednesbury,E14001547,England,1640,40.6,25.9,1640,0.0,606.0,649.0
-Tiverton and Minehead,E14001548,England,762,59.7,41.1,762,0.0,162.0,649.0
-Tonbridge,E14001549,England,1526,62.5,45.7,1526,0.0,71.0,649.0
-Tooting,E14001550,England,2322,46.2,29.8,2322,0.0,523.0,649.0
-Torbay,E14001551,England,1311,50.3,34.0,1311,0.0,418.0,649.0
-Torfaen,W07000109,Wales,829,53.9,38.2,1059,21.7,320.0,649.0
-Torridge and Tavistock,E14001552,England,814,57.4,42.8,814,0.0,230.0,649.0
-Tottenham,E14001553,England,5221,41.3,27.3,5399,3.3,596.0,649.0
-Truro and Falmouth,E14001554,England,1308,64.1,43.7,1308,0.0,35.0,649.0
-Tunbridge Wells,E14001555,England,1791,62.6,44.2,1791,0.0,69.0,649.0
-Twickenham,E14001556,England,2171,61.3,42.2,2171,0.0,102.0,649.0
-Tynemouth,E14001557,England,1362,56.2,40.4,1362,0.0,267.0,649.0
-Upper Bann,N05000017,Northern Ireland,875,57.3,41.7,875,0.0,233.0,649.0
-Uxbridge and South Ruislip,E14001558,England,3385,50.2,33.3,3385,0.0,423.0,649.0
-Vale of Glamorgan,W07000110,Wales,1253,47.6,33.8,1253,0.0,479.0,649.0
-Vauxhall and Camberwell Green,E14001559,England,3135,45.4,30.0,3135,0.0,538.0,649.0
-Wakefield and Rothwell,E14001560,England,1786,51.5,33.8,2058,13.2,387.0,649.0
-Wallasey,E14001561,England,1046,46.7,31.7,1046,0.0,502.0,649.0
-Walsall and Bloxwich,E14001562,England,2924,38.7,23.8,2924,0.0,623.0,649.0
-Walthamstow,E14001563,England,4187,41.7,27.8,4772,12.3,588.0,649.0
-Warrington North,E14001564,England,1483,42.3,29.6,1483,0.0,583.0,649.0
-Warrington South,E14001565,England,2134,51.2,33.6,3176,32.8,393.0,649.0
-Warwick and Leamington,E14001566,England,1775,60.2,43.7,2048,13.3,135.0,649.0
-Washington and Gateshead South,E14001567,England,1153,57.1,37.2,1153,0.0,237.0,649.0
-Watford,E14001568,England,3511,50.8,33.8,3511,0.0,405.0,649.0
-Waveney Valley,E14001569,England,888,65.7,46.4,888,0.0,14.0,649.0
-Weald of Kent,E14001570,England,1316,60.1,41.6,1511,12.9,142.0,649.0
-Wellingborough and Rushden,E14001571,England,1886,47.9,32.2,1886,0.0,472.0,649.0
-Wells and Mendip Hills,E14001572,England,1461,52.2,35.7,1637,10.8,364.0,649.0
-Welwyn Hatfield,E14001573,England,2163,49.5,32.8,2163,0.0,442.0,649.0
-West Aberdeenshire and Kincardine,S14000111,Scotland,1006,64.5,49.2,1006,0.0,26.0,649.0
-West Bromwich,E14001574,England,2351,41.7,27.1,2537,7.3,589.0,649.0
-West Dorset,E14001575,England,1224,61.8,44.6,1224,0.0,90.0,649.0
-West Dunbartonshire,S14000106,Scotland,947,46.6,32.9,947,0.0,508.0,649.0
-West Ham and Beckton,E14001576,England,5389,34.1,19.9,5992,10.1,643.0,649.0
-West Lancashire,E14001577,England,1436,50.9,35.3,1436,0.0,403.0,649.0
-West Suffolk,E14001578,England,1979,46.5,30.0,7096,72.1,512.0,649.0
-West Tyrone,N05000018,Northern Ireland,801,69.5,46.9,801,0.0,3.0,649.0
-West Worcestershire,E14001579,England,1147,64.4,44.9,1522,24.6,27.0,649.0
-Westmorland and Lonsdale,E14001580,England,901,67.3,49.9,901,0.0,5.0,649.0
-Weston-super-Mare,E14001581,England,1399,45.5,31.5,1553,9.9,535.0,649.0
-Wetherby and Easingwold,E14001582,England,1283,64.8,46.1,1505,14.8,23.0,649.0
-Whitehaven and Workington,E14001583,England,694,52.0,37.6,694,0.0,370.0,649.0
-Widnes and Halewood,E14001584,England,1215,43.9,29.7,1215,0.0,562.0,649.0
-Wigan,E14001585,England,1558,44.9,32.2,1558,0.0,546.0,649.0
-Wimbledon,E14001586,England,3461,58.7,39.8,4013,13.8,199.0,649.0
-Winchester,E14001587,England,1497,64.7,44.3,1497,0.0,25.0,649.0
-Windsor,E14001588,England,2678,56.9,38.3,2869,6.7,247.0,649.0
-Wirral West,E14001589,England,1165,62.1,45.0,1165,0.0,80.0,649.0
-Witham,E14001590,England,1518,62.8,43.7,1518,0.0,63.0,649.0
-Witney,E14001591,England,1422,60.5,42.0,1422,0.0,126.0,649.0
-Woking,E14001592,England,1942,53.2,37.7,1942,0.0,338.0,649.0
-Wokingham,E14001593,England,1896,65.1,48.2,1896,0.0,22.0,649.0
-Wolverhampton North East,E14001594,England,1817,44.4,29.7,1817,0.0,555.0,649.0
-Wolverhampton South East,E14001595,England,3157,38.9,23.3,3298,4.3,622.0,649.0
-Wolverhampton West,E14001596,England,3543,41.0,26.1,3773,6.1,600.0,649.0
-Worcester,E14001597,England,1535,46.6,31.4,1535,0.0,506.0,649.0
-Worsley and Eccles,E14001598,England,1791,49.1,33.4,1791,0.0,448.0,649.0
-Worthing West,E14001599,England,1366,58.9,42.9,1575,13.3,188.0,649.0
-Wrexham,W07000111,Wales,1057,55.9,40.9,1057,0.0,277.0,649.0
-Wycombe,E14001600,England,2411,51.6,34.0,2411,0.0,383.0,649.0
-Wyre Forest,E14001601,England,1335,51.8,34.2,2940,54.6,375.0,649.0
-Wythenshawe and Sale East,E14001602,England,1985,51.2,33.0,1985,0.0,394.0,649.0
-Yeovil,E14001603,England,926,56.6,40.0,926,0.0,254.0,649.0
-Ynys Môn,W07000112,Wales,529,57.3,39.7,529,0.0,234.0,649.0
-York Central,E14001604,England,1222,52.0,33.8,1222,0.0,371.0,649.0
-York Outer,E14001605,England,1371,65.5,42.7,1371,0.0,18.0,649.0
+Aberafan Maesteg,W07000081,Wales,939,46.5,31.5,939,0.0,508.0,649.0
+Aberdeen North,S14000060,Scotland,1069,51.8,37.0,1069,0.0,376.0,649.0
+Aberdeen South,S14000061,Scotland,2093,56.7,38.9,2093,0.0,247.0,649.0
+Aberdeenshire North and Moray East,S14000062,Scotland,906,60.2,45.0,906,0.0,136.0,649.0
+Airdrie and Shotts,S14000063,Scotland,1103,46.6,30.9,1103,0.0,504.0,649.0
+Aldershot,E14001063,England,1940,54.0,37.3,1940,0.0,315.0,649.0
+Aldridge-Brownhills,E14001064,England,1733,51.9,35.4,1733,0.0,372.0,649.0
+Alloa and Grangemouth,S14000064,Scotland,892,51.5,36.4,892,0.0,383.0,649.0
+Altrincham and Sale West,E14001065,England,2890,62.1,43.4,4418,34.6,74.0,649.0
+Alyn and Deeside,W07000082,Wales,1322,47.0,31.7,1322,0.0,488.0,649.0
+Amber Valley,E14001066,England,1047,53.6,37.2,1047,0.0,324.0,649.0
+Angus and Perthshire Glens,S14000065,Scotland,881,58.9,44.4,881,0.0,186.0,649.0
+Arbroath and Broughty Ferry,S14000066,Scotland,1028,54.9,37.0,1028,0.0,301.0,649.0
+"Argyll, Bute and South Lochaber",S14000067,Scotland,817,61.4,43.7,817,0.0,93.0,649.0
+Arundel and South Downs,E14001067,England,1270,61.2,42.8,1270,0.0,98.0,649.0
+Ashfield,E14001068,England,1109,46.0,32.0,1109,0.0,522.0,649.0
+Ashford,E14001069,England,1939,55.0,37.9,1939,0.0,292.0,649.0
+Ashton-under-Lyne,E14001070,England,1982,45.6,30.1,1982,0.0,529.0,649.0
+Aylesbury,E14001071,England,1998,53.5,36.4,1998,0.0,326.0,649.0
+"Ayr, Carrick and Cumnock",S14000107,Scotland,949,55.0,39.0,949,0.0,297.0,649.0
+Banbury,E14001072,England,1701,53.3,36.0,1701,0.0,330.0,649.0
+Bangor Aberconwy,W07000083,Wales,1014,60.9,44.7,1014,0.0,109.0,649.0
+Barking,E14001073,England,5672,39.3,25.5,5672,0.0,618.0,649.0
+Barnsley North,E14001074,England,1579,51.0,37.4,1579,0.0,398.0,649.0
+Barnsley South,E14001075,England,1118,42.3,30.1,1118,0.0,581.0,649.0
+Barrow and Furness,E14001076,England,1043,51.1,34.8,1043,0.0,394.0,649.0
+Basildon and Billericay,E14001077,England,2420,60.5,38.9,2846,15.0,119.0,649.0
+Basingstoke,E14001078,England,1412,53.0,34.2,1412,0.0,337.0,649.0
+Bassetlaw,E14001079,England,1365,51.6,35.7,1365,0.0,379.0,649.0
+Bath,E14001080,England,1757,59.5,41.4,1757,0.0,160.0,649.0
+Bathgate and Linlithgow,S14000068,Scotland,1018,50.6,36.0,1018,0.0,408.0,649.0
+Battersea,E14001081,England,2797,45.7,28.7,2797,0.0,527.0,649.0
+Beaconsfield,E14001082,England,2564,63.7,44.9,2564,0.0,40.0,649.0
+Beckenham and Penge,E14001083,England,2172,52.9,36.0,3311,34.4,343.0,649.0
+Bedford,E14001084,England,2763,41.5,27.0,2943,6.1,592.0,649.0
+Belfast East,N05000001,Northern Ireland,1629,49.7,32.9,1629,0.0,434.0,649.0
+Belfast North,N05000002,Northern Ireland,1060,48.7,34.7,1060,0.0,460.0,649.0
+Belfast South and Mid Down,N05000003,Northern Ireland,2916,48.5,31.2,2916,0.0,463.0,649.0
+Belfast West,N05000004,Northern Ireland,850,45.2,30.8,850,0.0,541.0,649.0
+Bermondsey and Old Southwark,E14001085,England,4538,47.5,31.5,6161,26.3,479.0,649.0
+"Berwickshire, Roxburgh and Selkirk",S14000108,Scotland,814,63.9,47.3,814,0.0,38.0,649.0
+Bethnal Green and Stepney,E14001086,England,6307,47.9,30.9,7801,19.2,468.0,649.0
+Beverley and Holderness,E14001087,England,1117,61.0,45.3,1117,0.0,103.0,649.0
+Bexhill and Battle,E14001088,England,1488,64.4,43.1,1488,0.0,27.0,649.0
+Bexleyheath and Crayford,E14001089,England,2060,47.9,29.8,2060,0.0,469.0,649.0
+Bicester and Woodstock,E14001090,England,1749,64.1,44.9,1749,0.0,33.0,649.0
+Birkenhead,E14001091,England,1857,47.7,32.0,1857,0.0,475.0,649.0
+Birmingham Edgbaston,E14001092,England,3474,45.1,30.6,3625,4.2,542.0,649.0
+Birmingham Erdington,E14001093,England,2895,35.6,21.7,3301,12.3,640.0,649.0
+Birmingham Hall Green and Moseley,E14001094,England,3756,40.8,26.1,3756,0.0,599.0,649.0
+Birmingham Hodge Hill and Solihull North,E14001095,England,2630,31.2,19.3,2630,0.0,649.0,649.0
+Birmingham Ladywood,E14001096,England,11057,42.7,26.0,11614,4.8,577.0,649.0
+Birmingham Northfield,E14001097,England,1564,46.7,31.3,1840,15.0,497.0,649.0
+Birmingham Perry Barr,E14001098,England,3878,34.8,22.3,3878,0.0,641.0,649.0
+Birmingham Selly Oak,E14001099,England,1506,39.3,25.3,1506,0.0,619.0,649.0
+Birmingham Yardley,E14001100,England,4006,33.3,20.7,4006,0.0,645.0,649.0
+Bishop Auckland,E14001101,England,1012,60.6,41.8,1012,0.0,115.0,649.0
+Blackburn,E14001102,England,2760,49.0,34.9,2760,0.0,448.0,649.0
+Blackley and Middleton South,E14001103,England,2883,37.9,23.8,4665,38.2,629.0,649.0
+Blackpool North and Fleetwood,E14001104,England,1028,54.9,37.4,1028,0.0,298.0,649.0
+Blackpool South,E14001105,England,2199,40.8,25.3,2199,0.0,600.0,649.0
+Blaenau Gwent and Rhymney,W07000084,Wales,804,45.4,30.1,804,0.0,536.0,649.0
+Blaydon and Consett,E14001106,England,933,51.4,35.7,933,0.0,384.0,649.0
+Blyth and Ashington,E14001107,England,982,44.1,29.6,982,0.0,559.0,649.0
+Bognor Regis and Littlehampton,E14001108,England,1168,49.0,34.0,1168,0.0,449.0,649.0
+Bolsover,E14001109,England,1014,55.8,36.3,1014,0.0,274.0,649.0
+Bolton North East,E14001110,England,3374,47.3,31.1,3374,0.0,481.0,649.0
+Bolton South and Walkden,E14001111,England,3302,43.6,29.6,3885,15.0,564.0,649.0
+Bolton West,E14001112,England,1972,52.2,35.3,2456,19.7,362.0,649.0
+Bootle,E14001113,England,1846,41.6,26.7,1846,0.0,590.0,649.0
+Boston and Skegness,E14001114,England,1474,42.9,30.9,1474,0.0,575.0,649.0
+Bournemouth East,E14001115,England,2113,47.3,31.8,2113,0.0,482.0,649.0
+Bournemouth West,E14001116,England,2456,50.3,33.8,2456,0.0,416.0,649.0
+Bracknell,E14001117,England,1392,52.9,35.0,1392,0.0,344.0,649.0
+Bradford East,E14001118,England,2757,38.4,24.6,2757,0.0,627.0,649.0
+Bradford South,E14001119,England,1712,45.2,30.3,1712,0.0,539.0,649.0
+Bradford West,E14001120,England,4386,40.3,24.5,4564,3.9,608.0,649.0
+Braintree,E14001121,England,1490,55.3,37.6,1490,0.0,284.0,649.0
+"Brecon, Radnor and Cwm Tawe",W07000085,Wales,768,59.0,42.4,768,0.0,185.0,649.0
+Brent East,E14001122,England,4846,40.2,25.8,4846,0.0,609.0,649.0
+Brent West,E14001123,England,5083,46.3,30.5,5083,0.0,510.0,649.0
+Brentford and Isleworth,E14001124,England,4745,45.3,31.1,4745,0.0,537.0,649.0
+Brentwood and Ongar,E14001125,England,2690,61.6,40.6,2690,0.0,85.0,649.0
+Bridgend,W07000086,Wales,1272,52.5,33.1,1272,0.0,356.0,649.0
+Bridgwater,E14001126,England,951,50.5,36.7,951,0.0,409.0,649.0
+Bridlington and The Wolds,E14001127,England,907,60.1,44.4,907,0.0,137.0,649.0
+Brigg and Immingham,E14001128,England,1023,55.6,37.0,1023,0.0,278.0,649.0
+Brighton Kemptown and Peacehaven,E14001129,England,1155,48.8,31.9,1155,0.0,454.0,649.0
+Brighton Pavilion,E14001130,England,2688,60.5,42.2,2688,0.0,120.0,649.0
+Bristol Central,E14001131,England,2425,60.7,43.8,2425,0.0,113.0,649.0
+Bristol East,E14001132,England,1877,47.2,31.5,1877,0.0,484.0,649.0
+Bristol North East,E14001133,England,1552,49.6,34.8,1552,0.0,436.0,649.0
+Bristol North West,E14001134,England,1711,51.3,37.2,2390,28.4,389.0,649.0
+Bristol South,E14001135,England,1338,49.7,34.8,1338,0.0,432.0,649.0
+Broadland and Fakenham,E14001136,England,915,63.1,42.8,915,0.0,50.0,649.0
+Bromley and Biggin Hill,E14001137,England,2426,58.8,38.9,2426,0.0,187.0,649.0
+Bromsgrove,E14001138,England,1624,63.1,42.9,2143,24.2,51.0,649.0
+Broxbourne,E14001139,England,2677,60.3,38.7,2677,0.0,128.0,649.0
+Broxtowe,E14001140,England,1204,57.8,41.5,1204,0.0,212.0,649.0
+Buckingham and Bletchley,E14001141,England,2241,53.9,36.5,2241,0.0,317.0,649.0
+Burnley,E14001142,England,1813,46.6,29.1,1813,0.0,502.0,649.0
+Burton and Uttoxeter,E14001143,England,2235,41.6,27.6,2235,0.0,591.0,649.0
+Bury North,E14001144,England,2172,48.8,33.3,2172,0.0,455.0,649.0
+Bury South,E14001145,England,2683,53.9,33.4,3294,18.5,318.0,649.0
+Bury St Edmunds and Stowmarket,E14001146,England,1286,65.6,48.8,1286,0.0,17.0,649.0
+Caerfyrddin,W07000087,Wales,1090,61.5,43.2,1090,0.0,92.0,649.0
+Caerphilly,W07000088,Wales,947,52.9,34.8,947,0.0,347.0,649.0
+"Caithness, Sutherland and Easter Ross",S14000069,Scotland,898,62.4,46.3,898,0.0,72.0,649.0
+Calder Valley,E14001147,England,1389,56.6,37.5,1389,0.0,248.0,649.0
+Camborne and Redruth,E14001148,England,1021,56.0,36.8,1021,0.0,267.0,649.0
+Cambridge,E14001149,England,1905,58.2,37.0,3198,40.4,202.0,649.0
+Cannock Chase,E14001150,England,1509,56.1,40.2,1509,0.0,260.0,649.0
+Canterbury,E14001151,England,1677,54.9,38.6,1845,9.1,299.0,649.0
+Cardiff East,W07000089,Wales,1868,46.6,28.5,1868,0.0,505.0,649.0
+Cardiff North,W07000090,Wales,1486,59.8,43.0,1486,0.0,154.0,649.0
+Cardiff South and Penarth,W07000091,Wales,2706,49.7,32.3,2706,0.0,435.0,649.0
+Cardiff West,W07000092,Wales,1555,50.1,33.2,1555,0.0,423.0,649.0
+Carlisle,E14001152,England,1272,56.1,37.1,1272,0.0,261.0,649.0
+Carshalton and Wallington,E14001153,England,2010,57.1,37.5,2010,0.0,231.0,649.0
+Castle Point,E14001154,England,1837,59.9,39.7,1837,0.0,145.0,649.0
+Central Ayrshire,S14000109,Scotland,912,51.2,35.7,912,0.0,393.0,649.0
+Central Devon,E14001155,England,1043,66.4,49.0,1043,0.0,8.0,649.0
+Central Suffolk and North Ipswich,E14001156,England,1124,57.9,41.6,1124,0.0,210.0,649.0
+Ceredigion Preseli,W07000093,Wales,776,59.5,43.0,776,0.0,163.0,649.0
+Chatham and Aylesford,E14001157,England,1866,52.3,34.3,1866,0.0,358.0,649.0
+Cheadle,E14001158,England,2364,60.0,39.5,2908,18.7,142.0,649.0
+Chelmsford,E14001159,England,2173,52.8,35.1,2173,0.0,348.0,649.0
+Chelsea and Fulham,E14001160,England,4312,46.9,29.8,4312,0.0,489.0,649.0
+Cheltenham,E14001161,England,2103,63.6,44.9,2103,0.0,41.0,649.0
+Chesham and Amersham,E14001162,England,2147,66.3,46.1,2147,0.0,9.0,649.0
+Chester North and Neston,E14001163,England,1598,55.0,37.9,1598,0.0,293.0,649.0
+Chester South and Eddisbury,E14001164,England,1656,63.0,41.1,1656,0.0,54.0,649.0
+Chesterfield,E14001165,England,1230,59.0,42.9,1230,0.0,181.0,649.0
+Chichester,E14001166,England,1595,61.1,42.7,1595,0.0,100.0,649.0
+Chingford and Woodford Green,E14001167,England,3025,49.7,32.8,3287,8.0,433.0,649.0
+Chippenham,E14001168,England,1383,63.2,47.5,1383,0.0,47.0,649.0
+Chipping Barnet,E14001169,England,3883,59.6,38.7,4084,4.9,157.0,649.0
+Chorley,E14001170,England,1769,60.0,33.7,1769,0.0,143.0,649.0
+Christchurch,E14001171,England,1265,58.7,39.1,1983,36.2,189.0,649.0
+Cities of London and Westminster,E14001172,England,28481,62.0,44.0,49599,42.6,78.0,649.0
+City of Durham,E14001173,England,1331,55.1,39.1,1331,0.0,288.0,649.0
+Clacton,E14001174,England,1087,46.9,31.9,1087,0.0,490.0,649.0
+Clapham and Brixton Hill,E14001175,England,2440,40.7,26.7,2440,0.0,601.0,649.0
+Clwyd East,W07000094,Wales,971,55.9,38.6,971,0.0,273.0,649.0
+Clwyd North,W07000095,Wales,1195,55.1,37.0,1195,0.0,291.0,649.0
+Coatbridge and Bellshill,S14000070,Scotland,1100,45.1,30.0,1100,0.0,543.0,649.0
+Colchester,E14001176,England,2202,50.3,31.5,2202,0.0,417.0,649.0
+Colne Valley,E14001177,England,1201,59.2,41.4,1201,0.0,173.0,649.0
+Congleton,E14001178,England,1453,60.1,43.6,1453,0.0,138.0,649.0
+Corby and East Northamptonshire,E14001179,England,1999,53.5,35.9,2579,22.5,327.0,649.0
+Coventry East,E14001180,England,3303,32.0,18.6,3303,0.0,648.0,649.0
+Coventry North West,E14001181,England,2356,40.1,26.1,2593,9.1,610.0,649.0
+Coventry South,E14001182,England,3284,43.1,27.5,5251,37.5,573.0,649.0
+Cowdenbeath and Kirkcaldy,S14000071,Scotland,1014,48.0,32.8,1014,0.0,466.0,649.0
+Cramlington and Killingworth,E14001183,England,1031,55.5,38.6,1031,0.0,281.0,649.0
+Crawley,E14001184,England,1948,46.8,31.6,1948,0.0,493.0,649.0
+Crewe and Nantwich,E14001185,England,1725,48.9,34.4,1725,0.0,450.0,649.0
+Croydon East,E14001186,England,2557,40.7,24.5,2557,0.0,602.0,649.0
+Croydon South,E14001187,England,2467,50.0,33.3,3348,26.3,424.0,649.0
+Croydon West,E14001188,England,5141,41.7,25.7,5430,5.3,586.0,649.0
+Cumbernauld and Kirkintilloch,S14000072,Scotland,931,48.7,34.0,931,0.0,461.0,649.0
+Dagenham and Rainham,E14001189,England,5303,45.6,28.4,5303,0.0,530.0,649.0
+Darlington,E14001190,England,1480,52.6,32.6,1480,0.0,350.0,649.0
+Dartford,E14001191,England,3213,52.9,35.4,3395,5.4,345.0,649.0
+Daventry,E14001192,England,1689,60.9,40.9,1689,0.0,107.0,649.0
+Derby North,E14001193,England,1752,48.7,34.4,2070,15.4,458.0,649.0
+Derby South,E14001194,England,3114,44.4,29.8,3114,0.0,555.0,649.0
+Derbyshire Dales,E14001195,England,1034,66.3,45.1,1034,0.0,10.0,649.0
+Dewsbury and Batley,E14001196,England,2347,43.5,30.4,2347,0.0,566.0,649.0
+Didcot and Wantage,E14001197,England,1404,62.0,43.7,1404,0.0,79.0,649.0
+Doncaster Central,E14001198,England,3433,38.5,25.7,3433,0.0,626.0,649.0
+Doncaster East and the Isle of Axholme,E14001199,England,1382,52.3,35.2,1647,16.1,359.0,649.0
+Doncaster North,E14001200,England,1466,48.9,27.7,1466,0.0,451.0,649.0
+Dorking and Horley,E14001201,England,1550,62.9,43.4,1550,0.0,58.0,649.0
+Dover and Deal,E14001202,England,1371,53.0,31.7,1371,0.0,338.0,649.0
+Droitwich and Evesham,E14001203,England,1590,60.3,44.0,2050,22.4,129.0,649.0
+Dudley,E14001204,England,1669,46.8,33.0,1842,9.4,494.0,649.0
+Dulwich and West Norwood,E14001205,England,2758,41.8,26.8,2758,0.0,585.0,649.0
+Dumfries and Galloway,S14000073,Scotland,629,57.4,42.6,629,0.0,224.0,649.0
+"Dumfriesshire, Clydesdale and Tweeddale",S14000074,Scotland,630,60.6,42.4,630,0.0,118.0,649.0
+Dundee Central,S14000075,Scotland,1709,53.0,35.0,1709,0.0,342.0,649.0
+Dunfermline and Dollar,S14000076,Scotland,1002,52.8,35.4,1002,0.0,349.0,649.0
+Dunstable and Leighton Buzzard,E14001206,England,2259,58.8,41.5,2259,0.0,188.0,649.0
+Dwyfor Meirionnydd,W07000096,Wales,761,60.4,41.5,761,0.0,127.0,649.0
+Ealing Central and Acton,E14001207,England,5277,48.8,30.7,8747,39.7,456.0,649.0
+Ealing North,E14001208,England,3151,47.0,29.7,3151,0.0,486.0,649.0
+Ealing Southall,E14001209,England,4208,44.2,29.1,4208,0.0,557.0,649.0
+Earley and Woodley,E14001210,England,1811,54.3,39.6,1811,0.0,310.0,649.0
+Easington,E14001211,England,879,46.4,32.3,879,0.0,509.0,649.0
+East Antrim,N05000005,Northern Ireland,793,60.4,40.6,793,0.0,126.0,649.0
+East Grinstead and Uckfield,E14001212,England,1502,59.3,40.1,1502,0.0,166.0,649.0
+East Ham,E14001213,England,7965,32.3,19.4,8151,2.3,647.0,649.0
+East Hampshire,E14001214,England,1202,65.2,44.8,1837,34.6,19.0,649.0
+East Kilbride and Strathaven,S14000077,Scotland,1201,56.2,40.9,1201,0.0,259.0,649.0
+East Londonderry,N05000006,Northern Ireland,771,59.3,40.2,771,0.0,170.0,649.0
+East Renfrewshire,S14000021,Scotland,1148,59.3,39.8,1148,0.0,171.0,649.0
+East Surrey,E14001215,England,1987,61.0,43.1,1987,0.0,104.0,649.0
+East Thanet,E14001216,England,1999,52.4,35.1,1999,0.0,357.0,649.0
+East Wiltshire,E14001217,England,1104,58.6,37.5,1104,0.0,192.0,649.0
+East Worthing and Shoreham,E14001218,England,1335,55.2,38.2,1335,0.0,286.0,649.0
+Eastbourne,E14001219,England,1667,57.0,38.4,1845,9.6,236.0,649.0
+Eastleigh,E14001220,England,1608,63.9,45.6,1608,0.0,37.0,649.0
+Edinburgh East and Musselburgh,S14000078,Scotland,2447,39.4,22.2,2447,0.0,617.0,649.0
+Edinburgh North and Leith,S14000079,Scotland,2900,57.0,40.0,4082,29.0,238.0,649.0
+Edinburgh South,S14000080,Scotland,1209,50.0,33.4,1209,0.0,428.0,649.0
+Edinburgh South West,S14000081,Scotland,1662,57.2,37.4,1662,0.0,229.0,649.0
+Edinburgh West,S14000082,Scotland,1331,54.6,39.7,1331,0.0,308.0,649.0
+Edmonton and Winchmore Hill,E14001221,England,3813,42.9,27.5,4267,10.6,576.0,649.0
+Ellesmere Port and Bromborough,E14001222,England,1459,51.1,35.8,1619,9.9,395.0,649.0
+Eltham and Chislehurst,E14001223,England,2472,49.8,34.5,2472,0.0,429.0,649.0
+Ely and East Cambridgeshire,E14001224,England,1316,60.9,43.8,1715,23.3,108.0,649.0
+Enfield North,E14001225,England,3725,46.2,30.5,3725,0.0,513.0,649.0
+Epping Forest,E14001226,England,3315,59.1,39.6,3315,0.0,177.0,649.0
+Epsom and Ewell,E14001227,England,2048,62.5,43.5,2048,0.0,67.0,649.0
+Erewash,E14001228,England,1153,56.4,40.4,1586,27.3,254.0,649.0
+Erith and Thamesmead,E14001229,England,4108,38.7,22.1,4108,0.0,624.0,649.0
+Esher and Walton,E14001230,England,1846,57.1,38.8,1846,0.0,232.0,649.0
+Exeter,E14001231,England,1457,54.8,38.7,1642,11.3,302.0,649.0
+Exmouth and Exeter East,E14001232,England,1333,61.1,42.0,1333,0.0,101.0,649.0
+Falkirk,S14000083,Scotland,1053,48.9,33.4,1053,0.0,453.0,649.0
+Fareham and Waterlooville,E14001233,England,1548,60.5,42.4,2088,25.9,121.0,649.0
+Farnham and Bordon,E14001234,England,1675,62.4,43.8,1675,0.0,71.0,649.0
+Faversham and Mid Kent,E14001235,England,1474,56.6,39.4,1474,0.0,249.0,649.0
+Feltham and Heston,E14001236,England,4298,42.4,28.5,4298,0.0,579.0,649.0
+Fermanagh and South Tyrone,N05000007,Northern Ireland,967,70.0,49.4,967,0.0,2.0,649.0
+Filton and Bradley Stoke,E14001237,England,1763,59.0,41.3,1763,0.0,182.0,649.0
+Finchley and Golders Green,E14001238,England,5989,59.0,40.5,7805,23.3,183.0,649.0
+Folkestone and Hythe,E14001239,England,1310,50.8,34.7,1529,14.3,400.0,649.0
+Forest of Dean,E14001240,England,1105,60.4,41.5,1105,0.0,123.0,649.0
+Foyle,N05000008,Northern Ireland,952,56.7,41.1,952,0.0,246.0,649.0
+Frome and East Somerset,E14001241,England,1143,61.9,45.2,1143,0.0,81.0,649.0
+Fylde,E14001242,England,1745,59.9,42.3,2000,12.8,146.0,649.0
+Gainsborough,E14001243,England,1199,57.8,38.4,1199,0.0,213.0,649.0
+Gateshead Central and Whickham,E14001244,England,1609,53.4,37.0,1609,0.0,329.0,649.0
+Gedling,E14001245,England,1294,56.9,39.4,1294,0.0,239.0,649.0
+Gillingham and Rainham,E14001246,England,1589,46.9,30.7,1819,12.6,491.0,649.0
+Glasgow East,S14000084,Scotland,2376,44.8,29.8,2641,10.0,548.0,649.0
+Glasgow North,S14000085,Scotland,4803,57.7,37.7,6881,30.2,219.0,649.0
+Glasgow North East,S14000086,Scotland,1139,37.2,25.1,1139,0.0,635.0,649.0
+Glasgow South,S14000087,Scotland,1300,42.6,28.3,1300,0.0,578.0,649.0
+Glasgow South West,S14000088,Scotland,2133,45.0,28.9,2133,0.0,544.0,649.0
+Glasgow West,S14000089,Scotland,1054,43.7,28.7,1054,0.0,563.0,649.0
+Glastonbury and Somerton,E14001247,England,933,59.4,39.8,933,0.0,164.0,649.0
+Glenrothes and Mid Fife,S14000090,Scotland,779,44.5,29.4,779,0.0,554.0,649.0
+Gloucester,E14001248,England,1878,52.1,35.9,1878,0.0,365.0,649.0
+Godalming and Ash,E14001249,England,1418,61.3,42.0,1418,0.0,94.0,649.0
+Goole and Pocklington,E14001250,England,1293,56.6,39.4,1293,0.0,250.0,649.0
+Gordon and Buchan,S14000091,Scotland,885,62.6,45.9,885,0.0,66.0,649.0
+Gorton and Denton,E14001251,England,3454,40.5,26.6,3454,0.0,605.0,649.0
+Gosport,E14001252,England,846,50.4,34.5,846,0.0,410.0,649.0
+Gower,W07000097,Wales,1084,56.4,38.4,1084,0.0,256.0,649.0
+Grantham and Bourne,E14001253,England,1266,55.8,37.1,1717,26.3,275.0,649.0
+Gravesham,E14001254,England,2735,47.6,31.6,2735,0.0,476.0,649.0
+Great Grimsby and Cleethorpes,E14001255,England,1924,43.3,27.0,2777,30.7,570.0,649.0
+Great Yarmouth,E14001256,England,1301,39.8,26.1,1301,0.0,613.0,649.0
+Greenwich and Woolwich,E14001257,England,4166,41.7,25.1,4586,9.2,587.0,649.0
+Guildford,E14001258,England,1691,61.9,42.8,1691,0.0,82.0,649.0
+Hackney North and Stoke Newington,E14001259,England,4142,53.9,39.6,4695,11.8,319.0,649.0
+Hackney South and Shoreditch,E14001260,England,5700,46.1,31.8,43295,86.8,519.0,649.0
+Halesowen,E14001261,England,1589,51.7,34.2,1795,11.5,377.0,649.0
+Halifax,E14001262,England,2057,50.8,36.2,2453,16.1,401.0,649.0
+Hamble Valley,E14001263,England,1732,59.1,43.2,1732,0.0,178.0,649.0
+Hamilton and Clyde Valley,S14000092,Scotland,1564,55.1,37.7,1564,0.0,290.0,649.0
+Hammersmith and Chiswick,E14001264,England,4384,52.6,35.6,9023,51.4,351.0,649.0
+Hampstead and Highgate,E14001265,England,3459,53.9,34.7,3698,6.5,320.0,649.0
+"Harborough, Oadby and Wigston",E14001266,England,1883,57.1,40.4,2399,21.5,233.0,649.0
+Harlow,E14001267,England,2496,51.8,35.5,3177,21.4,374.0,649.0
+Harpenden and Berkhamsted,E14001268,England,1918,64.4,48.0,1918,0.0,28.0,649.0
+Harrogate and Knaresborough,E14001269,England,1802,57.2,38.7,2474,27.2,227.0,649.0
+Harrow East,E14001270,England,4958,52.6,36.1,5431,8.7,352.0,649.0
+Harrow West,E14001271,England,6369,56.0,38.9,6401,0.5,268.0,649.0
+Hartlepool,E14001272,England,1121,47.5,32.7,1121,0.0,480.0,649.0
+Harwich and North Essex,E14001273,England,1568,59.1,40.6,1568,0.0,179.0,649.0
+Hastings and Rye,E14001274,England,1382,53.3,37.0,1382,0.0,331.0,649.0
+Havant,E14001275,England,1059,52.5,35.9,1059,0.0,354.0,649.0
+Hayes and Harlington,E14001276,England,4991,42.4,28.1,4991,0.0,580.0,649.0
+Hazel Grove,E14001277,England,1200,53.2,38.3,1200,0.0,334.0,649.0
+Hemel Hempstead,E14001278,England,2346,52.1,34.1,2346,0.0,366.0,649.0
+Hendon,E14001279,England,5130,49.4,33.3,5130,0.0,441.0,649.0
+Henley and Thame,E14001280,England,1495,65.2,47.8,1495,0.0,20.0,649.0
+Hereford and South Herefordshire,E14001281,England,1184,63.4,47.1,1184,0.0,45.0,649.0
+Herne Bay and Sandwich,E14001282,England,1364,55.6,36.1,1364,0.0,279.0,649.0
+Hertford and Stortford,E14001283,England,2178,63.1,43.5,2178,0.0,52.0,649.0
+Hertsmere,E14001284,England,3821,62.5,42.3,3821,0.0,68.0,649.0
+Hexham,E14001285,England,1088,64.2,46.0,1088,0.0,30.0,649.0
+Heywood and Middleton North,E14001286,England,1953,45.6,31.4,2133,8.4,531.0,649.0
+High Peak,E14001287,England,1130,60.4,43.6,1130,0.0,124.0,649.0
+Hinckley and Bosworth,E14001288,England,1335,55.0,34.5,1335,0.0,294.0,649.0
+Hitchin,E14001289,England,1712,62.0,43.0,1712,0.0,80.0,649.0
+Holborn and St Pancras,E14001290,England,9155,55.7,37.3,71570,87.2,277.0,649.0
+Honiton and Sidmouth,E14001291,England,944,65.7,48.4,944,0.0,16.0,649.0
+Hornchurch and Upminster,E14001292,England,2616,56.1,38.7,2616,0.0,262.0,649.0
+Hornsey and Friern Barnet,E14001293,England,2623,50.0,31.5,2964,11.5,425.0,649.0
+Horsham,E14001294,England,1525,61.3,42.3,1525,0.0,95.0,649.0
+Houghton and Sunderland South,E14001295,England,887,48.9,35.1,887,0.0,452.0,649.0
+Hove and Portslade,E14001296,England,2360,58.6,41.1,2360,0.0,193.0,649.0
+Huddersfield,E14001297,England,3149,47.9,32.5,3636,13.4,470.0,649.0
+Huntingdon,E14001298,England,1609,59.3,39.8,1609,0.0,167.0,649.0
+Hyndburn,E14001299,England,1478,46.7,31.4,1494,1.1,498.0,649.0
+Ilford North,E14001300,England,6660,51.4,35.3,6660,0.0,385.0,649.0
+Ilford South,E14001301,England,7037,41.2,26.4,7155,1.6,596.0,649.0
+Inverclyde and Renfrewshire West,S14000093,Scotland,875,52.3,34.7,875,0.0,361.0,649.0
+"Inverness, Skye and West Ross-shire",S14000094,Scotland,1165,59.3,43.3,1165,0.0,172.0,649.0
+Ipswich,E14001302,England,2609,40.7,27.4,3117,16.3,603.0,649.0
+Isle of Wight East,E14001303,England,677,58.1,41.9,677,0.0,205.0,649.0
+Isle of Wight West,E14001304,England,718,62.5,45.1,718,0.0,69.0,649.0
+Islington North,E14001305,England,3027,43.4,27.4,3332,9.2,569.0,649.0
+Islington South and Finsbury,E14001306,England,7390,48.5,32.1,36873,80.0,462.0,649.0
+Jarrow and Gateshead East,E14001307,England,1000,51.2,34.9,1000,0.0,390.0,649.0
+Keighley and Ilkley,E14001308,England,1440,54.4,38.0,1440,0.0,309.0,649.0
+Kenilworth and Southam,E14001309,England,1448,62.7,44.5,1671,13.3,62.0,649.0
+Kensington and Bayswater,E14001310,England,5699,46.1,29.5,6187,7.9,520.0,649.0
+Kettering,E14001311,England,1778,51.8,35.2,1778,0.0,375.0,649.0
+Kilmarnock and Loudoun,S14000110,Scotland,1074,51.9,35.8,1074,0.0,373.0,649.0
+Kingston and Surbiton,E14001312,England,2942,56.0,38.5,2942,0.0,269.0,649.0
+Kingston upon Hull East,E14001313,England,1080,40.6,29.4,1080,0.0,604.0,649.0
+Kingston upon Hull North and Cottingham,E14001314,England,1856,37.3,24.6,1856,0.0,634.0,649.0
+Kingston upon Hull West and Haltemprice,E14001315,England,2159,48.2,34.5,2159,0.0,464.0,649.0
+Kingswinford and South Staffordshire,E14001316,England,1158,62.7,44.7,1158,0.0,63.0,649.0
+Knowsley,E14001317,England,1281,40.5,27.2,1281,0.0,606.0,649.0
+Lagan Valley,N05000009,Northern Ireland,1013,64.0,44.5,1013,0.0,36.0,649.0
+Lancaster and Wyre,E14001318,England,1389,51.7,36.7,1389,0.0,378.0,649.0
+Leeds Central and Headingley,E14001319,England,2748,50.1,34.5,3012,8.8,421.0,649.0
+Leeds East,E14001320,England,3106,39.5,25.7,3549,12.5,616.0,649.0
+Leeds North East,E14001321,England,1948,49.3,33.2,1948,0.0,442.0,649.0
+Leeds North West,E14001322,England,1582,65.9,48.4,1756,9.9,14.0,649.0
+Leeds South,E14001323,England,3321,37.6,23.3,3633,8.6,632.0,649.0
+Leeds South West and Morley,E14001324,England,1648,54.6,38.3,1648,0.0,304.0,649.0
+Leeds West and Pudsey,E14001325,England,1607,50.2,32.6,1607,0.0,418.0,649.0
+Leicester East,E14001326,England,3228,50.4,34.9,3228,0.0,411.0,649.0
+Leicester South,E14001327,England,4154,46.0,30.7,4154,0.0,523.0,649.0
+Leicester West,E14001328,England,3048,37.1,23.1,3049,0.0,636.0,649.0
+Leigh and Atherton,E14001329,England,1806,47.1,32.5,1806,0.0,485.0,649.0
+Lewes,E14001330,England,1331,59.3,40.7,1331,0.0,168.0,649.0
+Lewisham East,E14001331,England,3011,36.4,22.3,3011,0.0,638.0,649.0
+Lewisham North,E14001332,England,2952,39.9,23.9,2952,0.0,612.0,649.0
+Lewisham West and East Dulwich,E14001333,England,1914,44.2,27.9,1914,0.0,558.0,649.0
+Leyton and Wanstead,E14001334,England,4140,44.3,29.1,4140,0.0,556.0,649.0
+Lichfield,E14001335,England,1629,58.4,39.1,1865,12.7,200.0,649.0
+Lincoln,E14001336,England,1460,53.0,38.7,1460,0.0,339.0,649.0
+Liverpool Garston,E14001337,England,1511,50.7,33.6,1927,21.6,404.0,649.0
+Liverpool Riverside,E14001338,England,5850,44.6,28.1,6063,3.5,551.0,649.0
+Liverpool Walton,E14001339,England,1397,33.1,21.1,1397,0.0,646.0,649.0
+Liverpool Wavertree,E14001340,England,2482,33.6,20.3,2728,9.0,644.0,649.0
+Liverpool West Derby,E14001341,England,1443,34.2,22.0,1443,0.0,642.0,649.0
+Livingston,S14000095,Scotland,1150,51.1,35.0,1150,0.0,397.0,649.0
+Llanelli,W07000098,Wales,857,50.4,34.7,857,0.0,414.0,649.0
+Lothian East,S14000096,Scotland,770,60.8,44.4,770,0.0,112.0,649.0
+Loughborough,E14001342,England,1528,57.3,41.5,1528,0.0,225.0,649.0
+Louth and Horncastle,E14001343,England,908,59.9,41.9,908,0.0,147.0,649.0
+Lowestoft,E14001344,England,908,53.2,37.6,908,0.0,335.0,649.0
+Luton North,E14001345,England,2978,41.7,27.1,2978,0.0,588.0,649.0
+Luton South and South Bedfordshire,E14001346,England,5847,36.5,23.6,5847,0.0,637.0,649.0
+Macclesfield,E14001347,England,1610,59.8,42.0,1610,0.0,151.0,649.0
+Maidenhead,E14001348,England,2137,56.6,39.2,2137,0.0,251.0,649.0
+Maidstone and Malling,E14001349,England,2714,56.8,37.6,2714,0.0,243.0,649.0
+Makerfield,E14001350,England,1150,46.3,30.8,1282,10.3,511.0,649.0
+Maldon,E14001351,England,1801,60.2,38.5,1801,0.0,131.0,649.0
+Manchester Central,E14001352,England,8959,51.4,33.0,11425,21.6,386.0,649.0
+Manchester Rusholme,E14001353,England,3732,37.4,23.3,4033,7.5,633.0,649.0
+Manchester Withington,E14001354,England,2122,49.6,31.1,2383,11.0,437.0,649.0
+Mansfield,E14001355,England,1654,43.2,30.5,1986,16.7,572.0,649.0
+Melksham and Devizes,E14001356,England,985,62.1,45.0,985,0.0,75.0,649.0
+Melton and Syston,E14001357,England,1269,58.5,40.5,1269,0.0,197.0,649.0
+Meriden and Solihull East,E14001358,England,1579,56.3,38.8,1579,0.0,258.0,649.0
+Merthyr Tydfil and Aberdare,W07000099,Wales,902,46.0,31.4,902,0.0,524.0,649.0
+Mid Bedfordshire,E14001359,England,1579,60.1,42.2,1579,0.0,139.0,649.0
+Mid Buckinghamshire,E14001360,England,1454,63.5,42.6,1454,0.0,43.0,649.0
+Mid Cheshire,E14001361,England,1118,51.1,33.0,1118,0.0,396.0,649.0
+Mid Derbyshire,E14001362,England,1030,59.6,44.9,1030,0.0,158.0,649.0
+Mid Dorset and North Poole,E14001363,England,2008,38.3,26.3,4508,55.5,628.0,649.0
+Mid Dunbartonshire,S14000097,Scotland,1027,57.8,41.6,1027,0.0,215.0,649.0
+Mid Leicestershire,E14001364,England,1622,57.4,37.9,1622,0.0,223.0,649.0
+Mid Norfolk,E14001365,England,950,63.5,46.2,950,0.0,44.0,649.0
+Mid Sussex,E14001366,England,1549,62.9,44.4,1549,0.0,59.0,649.0
+Mid Ulster,N05000010,Northern Ireland,895,67.8,48.5,895,0.0,3.0,649.0
+Mid and South Pembrokeshire,W07000100,Wales,1209,57.6,36.9,1209,0.0,220.0,649.0
+Middlesbrough South and East Cleveland,E14001368,England,920,47.8,32.7,920,0.0,472.0,649.0
+Middlesbrough and Thornaby East,E14001367,England,3078,37.7,25.1,3078,0.0,631.0,649.0
+Midlothian,S14000045,Scotland,1066,53.8,38.4,1066,0.0,322.0,649.0
+Milton Keynes Central,E14001369,England,3695,51.6,32.4,3695,0.0,380.0,649.0
+Milton Keynes North,E14001370,England,2580,54.8,37.8,2623,1.6,303.0,649.0
+Mitcham and Morden,E14001371,England,3296,45.2,29.1,3423,3.7,540.0,649.0
+Monmouthshire,W07000101,Wales,1122,63.0,42.1,1122,0.0,57.0,649.0
+Montgomeryshire and Glyndwr,W07000102,Wales,841,59.9,41.0,841,0.0,150.0,649.0
+"Moray West, Nairn and Strathspey",S14000098,Scotland,888,61.0,45.2,888,0.0,106.0,649.0
+Morecambe and Lunesdale,E14001372,England,1190,57.8,40.2,1190,0.0,214.0,649.0
+"Motherwell, Wishaw and Carluke",S14000099,Scotland,1417,45.9,31.3,1417,0.0,526.0,649.0
+Na h-Eileanan an Iar,S14000027,Scotland,176,,,176,0.0,,
+Neath and Swansea East,W07000103,Wales,1421,56.4,40.0,1421,0.0,257.0,649.0
+New Forest East,E14001373,England,1009,59.2,42.0,1009,0.0,174.0,649.0
+New Forest West,E14001374,England,1190,67.1,41.6,1190,0.0,5.0,649.0
+Newark,E14001375,England,1377,59.8,40.8,1377,0.0,152.0,649.0
+Newbury,E14001376,England,1517,60.2,42.3,1517,0.0,132.0,649.0
+Newcastle upon Tyne Central and West,E14001377,England,3245,43.3,28.1,3245,0.0,571.0,649.0
+Newcastle upon Tyne East and Wallsend,E14001378,England,1459,44.6,31.3,1459,0.0,552.0,649.0
+Newcastle upon Tyne North,E14001379,England,1608,58.1,38.8,1608,0.0,206.0,649.0
+Newcastle-under-Lyme,E14001380,England,1336,55.0,37.8,1336,0.0,295.0,649.0
+Newport East,W07000104,Wales,2006,45.3,30.2,2006,0.0,538.0,649.0
+Newport West and Islwyn,W07000105,Wales,1204,53.3,34.6,1204,0.0,333.0,649.0
+Newry and Armagh,N05000011,Northern Ireland,1365,60.8,42.9,1365,0.0,111.0,649.0
+Newton Abbot,E14001381,England,989,66.1,46.3,989,0.0,12.0,649.0
+Newton Aycliffe and Spennymoor,E14001382,England,1092,55.0,36.1,1092,0.0,296.0,649.0
+Normanton and Hemsworth,E14001383,England,1030,46.7,32.0,1030,0.0,499.0,649.0
+North Antrim,N05000012,Northern Ireland,706,54.1,36.7,706,0.0,314.0,649.0
+North Ayrshire and Arran,S14000048,Scotland,805,47.6,32.8,805,0.0,478.0,649.0
+North Bedfordshire,E14001384,England,1629,58.7,39.0,1629,0.0,190.0,649.0
+North Cornwall,E14001385,England,917,61.3,43.6,917,0.0,96.0,649.0
+North Cotswolds,E14001386,England,1328,64.5,44.0,1328,0.0,25.0,649.0
+North Devon,E14001387,England,1037,60.6,44.1,1037,0.0,116.0,649.0
+North Dorset,E14001388,England,907,61.1,43.0,907,0.0,102.0,649.0
+North Down,N05000013,Northern Ireland,770,59.2,42.2,770,0.0,176.0,649.0
+North Durham,E14001389,England,881,55.1,38.4,881,0.0,289.0,649.0
+North East Cambridgeshire,E14001390,England,1328,54.1,37.4,1328,0.0,312.0,649.0
+North East Derbyshire,E14001391,England,942,58.7,39.8,942,0.0,191.0,649.0
+North East Fife,S14000100,Scotland,676,58.0,43.6,676,0.0,209.0,649.0
+North East Hampshire,E14001392,England,1405,60.5,42.1,1405,0.0,122.0,649.0
+North East Hertfordshire,E14001393,England,1548,58.5,40.8,1548,0.0,198.0,649.0
+North East Somerset and Hanham,E14001394,England,1183,61.6,42.1,1183,0.0,86.0,649.0
+North Herefordshire,E14001395,England,1378,53.0,35.3,3076,55.2,340.0,649.0
+North Norfolk,E14001396,England,703,60.2,43.0,703,0.0,133.0,649.0
+North Northumberland,E14001397,England,917,61.5,45.1,917,0.0,90.0,649.0
+North Shropshire,E14001398,England,1040,59.2,41.2,1040,0.0,175.0,649.0
+North Somerset,E14001399,England,1347,58.4,41.9,1347,0.0,201.0,649.0
+North Warwickshire and Bedworth,E14001400,England,1345,49.2,33.8,1345,0.0,444.0,649.0
+North West Cambridgeshire,E14001401,England,2419,54.2,36.8,2419,0.0,311.0,649.0
+North West Essex,E14001402,England,1937,60.1,42.3,1937,0.0,140.0,649.0
+North West Hampshire,E14001403,England,1360,55.9,38.9,1360,0.0,271.0,649.0
+North West Leicestershire,E14001404,England,1368,61.7,42.0,1368,0.0,83.0,649.0
+North West Norfolk,E14001405,England,1126,59.1,39.5,1126,0.0,180.0,649.0
+Northampton North,E14001406,England,4184,40.4,24.7,4184,0.0,607.0,649.0
+Northampton South,E14001407,England,2559,52.2,35.1,2559,0.0,363.0,649.0
+Norwich North,E14001408,England,1330,58.5,43.7,1330,0.0,199.0,649.0
+Norwich South,E14001409,England,2699,62.7,37.2,2699,0.0,64.0,649.0
+Nottingham East,E14001410,England,4072,49.6,31.7,4072,0.0,438.0,649.0
+Nottingham North and Kimberley,E14001411,England,1655,41.3,26.2,1655,0.0,594.0,649.0
+Nottingham South,E14001412,England,1730,44.0,30.0,1730,0.0,560.0,649.0
+Nuneaton,E14001413,England,1543,47.8,33.5,1703,9.4,473.0,649.0
+Old Bexley and Sidcup,E14001414,England,2067,57.1,39.5,2416,14.4,234.0,649.0
+Oldham East and Saddleworth,E14001415,England,2493,42.3,29.2,2493,0.0,582.0,649.0
+"Oldham West, Chadderton and Royton",E14001416,England,2752,46.6,31.8,2752,0.0,503.0,649.0
+Orkney and Shetland,S14000051,Scotland,399,73.4,59.4,399,0.0,1.0,649.0
+Orpington,E14001417,England,2036,52.2,34.4,2036,0.0,364.0,649.0
+Ossett and Denby Dale,E14001418,England,1322,60.4,42.1,1322,0.0,125.0,649.0
+Oxford East,E14001419,England,1585,46.2,29.2,1585,0.0,514.0,649.0
+Oxford West and Abingdon,E14001420,England,1453,58.1,40.9,1453,0.0,207.0,649.0
+Paisley and Renfrewshire North,S14000101,Scotland,1269,46.8,32.2,1269,0.0,496.0,649.0
+Paisley and Renfrewshire South,S14000102,Scotland,1112,52.0,34.9,1112,0.0,371.0,649.0
+Peckham,E14001421,England,3091,37.8,23.3,3091,0.0,630.0,649.0
+Pendle and Clitheroe,E14001422,England,1980,45.9,31.6,2014,1.7,525.0,649.0
+Penistone and Stocksbridge,E14001423,England,1055,48.8,33.7,1055,0.0,457.0,649.0
+Penrith and Solway,E14001424,England,954,63.2,43.2,954,0.0,48.0,649.0
+Perth and Kinross-shire,S14000103,Scotland,962,58.6,43.1,962,0.0,196.0,649.0
+Peterborough,E14001425,England,3537,38.8,24.7,3537,0.0,622.0,649.0
+Plymouth Moor View,E14001426,England,805,46.7,33.2,805,0.0,500.0,649.0
+Plymouth Sutton and Devonport,E14001427,England,1821,49.8,33.2,1821,0.0,430.0,649.0
+"Pontefract, Castleford and Knottingley",E14001428,England,1070,48.1,32.1,1070,0.0,465.0,649.0
+Pontypridd,W07000106,Wales,1186,50.2,34.3,1226,3.3,420.0,649.0
+Poole,E14001429,England,2127,57.5,37.1,2127,0.0,221.0,649.0
+Poplar and Limehouse,E14001430,England,6941,43.6,26.7,8280,16.2,565.0,649.0
+Portsmouth North,E14001431,England,1947,54.6,39.2,1947,0.0,305.0,649.0
+Portsmouth South,E14001432,England,2068,42.1,26.7,2068,0.0,584.0,649.0
+Preston,E14001433,England,3288,44.7,27.8,3288,0.0,549.0,649.0
+Putney,E14001434,England,2531,47.8,31.3,2531,0.0,474.0,649.0
+Queen's Park and Maida Vale,E14001435,England,4023,39.6,24.8,4023,0.0,615.0,649.0
+Rawmarsh and Conisbrough,E14001436,England,1300,53.7,36.5,1300,0.0,323.0,649.0
+Rayleigh and Wickford,E14001437,England,1730,57.7,37.9,1730,0.0,216.0,649.0
+Reading Central,E14001438,England,2634,52.5,34.7,2634,0.0,355.0,649.0
+Reading West and Mid Berkshire,E14001439,England,1260,58.1,41.6,1260,0.0,208.0,649.0
+Redcar,E14001440,England,1107,43.9,29.4,1107,0.0,561.0,649.0
+Redditch,E14001441,England,1623,50.0,35.4,1623,0.0,426.0,649.0
+Reigate,E14001442,England,1973,60.2,42.4,1973,0.0,134.0,649.0
+Rhondda and Ogmore,W07000107,Wales,840,43.9,27.9,840,0.0,562.0,649.0
+Ribble Valley,E14001443,England,1746,61.6,44.3,1746,0.0,87.0,649.0
+Richmond Park,E14001445,England,2512,55.9,37.6,2512,0.0,272.0,649.0
+Richmond and Northallerton,E14001444,England,982,60.2,42.5,1434,31.5,135.0,649.0
+Rochdale,E14001446,England,2126,46.5,31.5,2126,0.0,506.0,649.0
+Rochester and Strood,E14001447,England,2552,56.4,37.8,2552,0.0,255.0,649.0
+Romford,E14001448,England,3278,50.8,34.7,3278,0.0,402.0,649.0
+Romsey and Southampton North,E14001449,England,1428,59.7,43.0,1428,0.0,155.0,649.0
+Rossendale and Darwen,E14001450,England,1584,52.3,35.4,1584,0.0,360.0,649.0
+Rother Valley,E14001451,England,978,49.1,35.1,978,0.0,445.0,649.0
+Rotherham,E14001452,England,1801,50.7,35.4,1801,0.0,405.0,649.0
+Rugby,E14001453,England,1951,56.1,38.2,1951,0.0,263.0,649.0
+"Ruislip, Northwood and Pinner",E14001454,England,3324,61.5,42.8,6993,52.5,91.0,649.0
+Runcorn and Helsby,E14001455,England,1127,51.6,35.3,1127,0.0,381.0,649.0
+Runnymede and Weybridge,E14001456,England,2559,59.6,40.0,2772,7.7,159.0,649.0
+Rushcliffe,E14001457,England,1494,60.6,44.0,1494,0.0,117.0,649.0
+Rutherglen,S14000104,Scotland,1249,46.5,31.5,1249,0.0,507.0,649.0
+Rutland and Stamford,E14001458,England,1337,63.4,43.9,1337,0.0,46.0,649.0
+Salford,E14001459,England,4102,45.5,30.6,4306,4.7,534.0,649.0
+Salisbury,E14001460,England,1312,65.8,44.6,1312,0.0,15.0,649.0
+Scarborough and Whitby,E14001461,England,1050,55.4,42.8,1050,0.0,283.0,649.0
+Scunthorpe,E14001462,England,1611,43.5,30.4,1611,0.0,567.0,649.0
+Sefton Central,E14001463,England,1131,52.6,36.7,1131,0.0,353.0,649.0
+Selby,E14001464,England,1202,56.9,39.2,1202,0.0,240.0,649.0
+Sevenoaks,E14001465,England,2137,62.1,43.1,2137,0.0,76.0,649.0
+Sheffield Brightside and Hillsborough,E14001466,England,2011,46.2,29.3,2011,0.0,515.0,649.0
+Sheffield Central,E14001467,England,2421,50.1,33.7,2612,7.3,422.0,649.0
+Sheffield Hallam,E14001468,England,967,63.1,45.6,967,0.0,53.0,649.0
+Sheffield Heeley,E14001469,England,1365,44.8,29.7,1365,0.0,547.0,649.0
+Sheffield South East,E14001470,England,1887,50.2,32.7,1887,0.0,419.0,649.0
+Sherwood Forest,E14001471,England,1148,51.4,34.3,1148,0.0,387.0,649.0
+Shipley,E14001472,England,1372,57.2,39.8,1372,0.0,228.0,649.0
+Shrewsbury,E14001473,England,1307,60.8,40.2,1307,0.0,110.0,649.0
+Sittingbourne and Sheppey,E14001474,England,1550,53.8,37.7,1550,0.0,321.0,649.0
+Skipton and Ripon,E14001475,England,1287,67.1,49.0,1287,0.0,6.0,649.0
+Sleaford and North Hykeham,E14001476,England,999,56.0,37.9,999,0.0,270.0,649.0
+Slough,E14001477,England,4817,45.6,29.7,4817,0.0,532.0,649.0
+Smethwick,E14001478,England,3647,36.1,22.8,3647,0.0,639.0,649.0
+Solihull West and Shirley,E14001479,England,2127,56.8,37.8,2496,14.8,244.0,649.0
+South Antrim,N05000014,Northern Ireland,828,59.7,41.1,828,0.0,156.0,649.0
+South Basildon and East Thurrock,E14001480,England,2001,49.6,32.7,2001,0.0,439.0,649.0
+South Cambridgeshire,E14001481,England,1462,64.7,46.2,1462,0.0,24.0,649.0
+South Cotswolds,E14001482,England,1485,63.2,43.5,1485,0.0,49.0,649.0
+South Derbyshire,E14001483,England,1184,55.6,36.2,1574,24.8,280.0,649.0
+South Devon,E14001484,England,925,64.2,45.6,925,0.0,31.0,649.0
+South Dorset,E14001485,England,971,56.1,41.1,971,0.0,264.0,649.0
+South Down,N05000015,Northern Ireland,766,66.2,49.9,990,22.6,11.0,649.0
+South East Cornwall,E14001486,England,959,60.0,42.3,959,0.0,144.0,649.0
+South Holland and The Deepings,E14001487,England,1520,55.5,39.7,1832,17.0,282.0,649.0
+South Leicestershire,E14001488,England,1567,62.3,44.0,1567,0.0,73.0,649.0
+South Norfolk,E14001489,England,1055,63.0,44.7,1055,0.0,55.0,649.0
+South Northamptonshire,E14001490,England,1726,63.6,44.3,1726,0.0,42.0,649.0
+South Ribble,E14001491,England,1326,57.7,37.5,1326,0.0,217.0,649.0
+South Shields,E14001492,England,1066,46.2,29.4,1066,0.0,516.0,649.0
+South Shropshire,E14001493,England,1129,59.5,42.8,1129,0.0,161.0,649.0
+South Suffolk,E14001494,England,1138,59.0,41.3,1138,0.0,184.0,649.0
+South West Devon,E14001495,England,886,57.0,40.7,886,0.0,237.0,649.0
+South West Hertfordshire,E14001496,England,2413,59.3,43.1,2413,0.0,169.0,649.0
+South West Norfolk,E14001497,England,998,57.1,37.6,998,0.0,235.0,649.0
+South West Wiltshire,E14001498,England,962,54.9,36.8,962,0.0,300.0,649.0
+Southampton Itchen,E14001499,England,1923,46.8,31.4,1923,0.0,495.0,649.0
+Southampton Test,E14001500,England,2331,44.9,29.2,2331,0.0,545.0,649.0
+Southend East and Rochford,E14001501,England,2452,54.6,37.4,2452,0.0,306.0,649.0
+Southend West and Leigh,E14001502,England,2564,59.4,38.1,2717,5.6,165.0,649.0
+Southgate and Wood Green,E14001503,England,5669,48.7,32.4,7886,28.1,459.0,649.0
+Southport,E14001504,England,2058,41.5,26.5,2058,0.0,593.0,649.0
+Spelthorne,E14001505,England,2294,52.0,36.7,2294,0.0,367.0,649.0
+Spen Valley,E14001506,England,1503,53.0,34.0,1503,0.0,341.0,649.0
+St Albans,E14001507,England,2154,59.9,39.7,2376,9.3,148.0,649.0
+St Austell and Newquay,E14001508,England,1136,59.9,44.3,1136,0.0,149.0,649.0
+St Helens North,E14001509,England,1146,45.7,30.6,1146,0.0,528.0,649.0
+St Helens South and Whiston,E14001510,England,1314,49.5,35.5,1314,0.0,440.0,649.0
+St Ives,E14001511,England,852,61.0,42.5,852,0.0,105.0,649.0
+St Neots and Mid Cambridgeshire,E14001512,England,1469,57.7,37.6,1469,0.0,218.0,649.0
+Stafford,E14001513,England,1193,54.1,36.3,1193,0.0,313.0,649.0
+Staffordshire Moorlands,E14001514,England,698,58.6,43.7,698,0.0,194.0,649.0
+Stalybridge and Hyde,E14001515,England,1360,50.4,34.0,1360,0.0,412.0,649.0
+Stevenage,E14001516,England,1932,54.0,36.6,2137,9.6,316.0,649.0
+Stirling and Strathallan,S14000105,Scotland,1179,57.2,41.3,1179,0.0,230.0,649.0
+Stockport,E14001517,England,2510,54.6,37.5,2510,0.0,307.0,649.0
+Stockton North,E14001518,England,1958,55.2,35.1,2121,7.7,287.0,649.0
+Stockton West,E14001519,England,1179,52.9,37.8,1179,0.0,346.0,649.0
+Stoke-on-Trent Central,E14001520,England,2492,39.2,24.0,2492,0.0,620.0,649.0
+Stoke-on-Trent North,E14001521,England,1491,38.8,25.3,1491,0.0,623.0,649.0
+Stoke-on-Trent South,E14001522,England,1070,47.3,32.4,1070,0.0,483.0,649.0
+"Stone, Great Wyrley and Penkridge",E14001523,England,1233,61.6,40.8,1534,19.6,88.0,649.0
+Stourbridge,E14001524,England,1823,53.3,36.9,2317,21.3,332.0,649.0
+Strangford,N05000016,Northern Ireland,738,55.3,38.6,738,0.0,285.0,649.0
+Stratford and Bow,E14001525,England,5463,39.8,25.4,5465,0.0,614.0,649.0
+Stratford-on-Avon,E14001526,England,1712,62.1,43.8,2466,30.6,77.0,649.0
+Streatham and Croydon North,E14001527,England,3336,46.1,29.8,3336,0.0,521.0,649.0
+Stretford and Urmston,E14001528,England,2230,49.1,32.2,2230,0.0,446.0,649.0
+Stroud,E14001529,England,1104,63.8,46.9,1104,0.0,39.0,649.0
+Suffolk Coastal,E14001530,England,1067,56.6,38.5,1067,0.0,252.0,649.0
+Sunderland Central,E14001531,England,1587,43.0,29.8,1587,0.0,574.0,649.0
+Surrey Heath,E14001532,England,1680,61.3,42.5,1680,0.0,97.0,649.0
+Sussex Weald,E14001533,England,1145,61.7,43.8,1317,13.1,84.0,649.0
+Sutton Coldfield,E14001535,England,1990,60.1,38.9,2558,22.2,141.0,649.0
+Sutton and Cheam,E14001534,England,2225,58.2,40.7,2225,0.0,203.0,649.0
+Swansea West,W07000108,Wales,1604,50.4,29.5,1604,0.0,415.0,649.0
+Swindon North,E14001536,England,1385,49.8,33.9,1385,0.0,431.0,649.0
+Swindon South,E14001537,England,1962,46.2,31.3,1962,0.0,517.0,649.0
+Tamworth,E14001538,England,1507,53.5,37.0,1507,0.0,328.0,649.0
+Tatton,E14001539,England,2682,66.1,46.5,2682,0.0,13.0,649.0
+Taunton and Wellington,E14001540,England,1879,55.8,40.2,1879,0.0,276.0,649.0
+Telford,E14001541,England,1631,47.9,31.1,1631,0.0,471.0,649.0
+Tewkesbury,E14001542,England,1205,57.9,42.7,1205,0.0,211.0,649.0
+The Wrekin,E14001543,England,1380,50.4,34.7,1380,0.0,413.0,649.0
+Thirsk and Malton,E14001544,England,995,63.0,43.5,995,0.0,56.0,649.0
+Thornbury and Yate,E14001545,England,1192,64.5,47.0,1192,0.0,26.0,649.0
+Thurrock,E14001546,England,3727,44.5,28.5,3727,0.0,553.0,649.0
+Tipton and Wednesbury,E14001547,England,1731,40.1,25.6,1731,0.0,611.0,649.0
+Tiverton and Minehead,E14001548,England,788,59.5,41.0,788,0.0,162.0,649.0
+Tonbridge,E14001549,England,1590,62.8,45.8,1590,0.0,61.0,649.0
+Tooting,E14001550,England,2428,46.2,29.9,2428,0.0,518.0,649.0
+Torbay,E14001551,England,1358,50.7,34.2,1358,0.0,406.0,649.0
+Torfaen,W07000109,Wales,860,53.6,37.8,1090,21.1,325.0,649.0
+Torridge and Tavistock,E14001552,England,844,57.5,42.9,844,0.0,222.0,649.0
+Tottenham,E14001553,England,5451,41.1,27.1,5631,3.2,597.0,649.0
+Truro and Falmouth,E14001554,England,1370,64.0,43.3,1370,0.0,35.0,649.0
+Tunbridge Wells,E14001555,England,1867,62.6,43.8,1867,0.0,65.0,649.0
+Twickenham,E14001556,England,2277,61.2,41.9,2277,0.0,99.0,649.0
+Tynemouth,E14001557,England,1416,56.1,40.6,1416,0.0,265.0,649.0
+Upper Bann,N05000017,Northern Ireland,948,56.9,41.7,948,0.0,242.0,649.0
+Uxbridge and South Ruislip,E14001558,England,3512,50.0,32.9,3512,0.0,427.0,649.0
+Vale of Glamorgan,W07000110,Wales,1304,48.0,34.3,1304,0.0,467.0,649.0
+Vauxhall and Camberwell Green,E14001559,England,3298,45.4,30.0,3298,0.0,535.0,649.0
+Wakefield and Rothwell,E14001560,England,1875,51.4,33.7,2155,13.0,388.0,649.0
+Wallasey,E14001561,England,1099,47.0,31.3,1099,0.0,487.0,649.0
+Walsall and Bloxwich,E14001562,England,3068,38.9,23.9,3068,0.0,621.0,649.0
+Walthamstow,E14001563,England,4397,41.7,27.5,5012,12.3,589.0,649.0
+Warrington North,E14001564,England,1526,42.3,29.3,1526,0.0,583.0,649.0
+Warrington South,E14001565,England,2223,51.2,33.7,3325,33.1,391.0,649.0
+Warwick and Leamington,E14001566,England,1857,60.3,43.6,2141,13.3,130.0,649.0
+Washington and Gateshead South,E14001567,England,1198,56.8,37.1,1198,0.0,245.0,649.0
+Watford,E14001568,England,3665,50.6,33.8,3665,0.0,407.0,649.0
+Waveney Valley,E14001569,England,922,65.2,45.8,922,0.0,21.0,649.0
+Weald of Kent,E14001570,England,1374,59.8,40.9,1579,13.0,153.0,649.0
+Wellingborough and Rushden,E14001571,England,2001,47.6,31.7,2001,0.0,477.0,649.0
+Wells and Mendip Hills,E14001572,England,1530,52.0,35.6,1706,10.3,368.0,649.0
+Welwyn Hatfield,E14001573,England,2269,49.1,32.4,2269,0.0,447.0,649.0
+West Aberdeenshire and Kincardine,S14000111,Scotland,1046,64.1,48.6,1046,0.0,34.0,649.0
+West Bromwich,E14001574,England,2464,41.3,27.0,2653,7.1,595.0,649.0
+West Dorset,E14001575,England,1268,62.5,44.6,1268,0.0,70.0,649.0
+West Dunbartonshire,S14000106,Scotland,996,46.7,33.2,996,0.0,501.0,649.0
+West Ham and Beckton,E14001576,England,5621,34.2,19.8,6236,9.9,643.0,649.0
+West Lancashire,E14001577,England,1497,50.8,35.1,1497,0.0,403.0,649.0
+West Suffolk,E14001578,England,2075,46.3,29.3,7487,72.3,512.0,649.0
+West Tyrone,N05000018,Northern Ireland,859,67.2,46.0,859,0.0,4.0,649.0
+West Worcestershire,E14001579,England,1200,64.2,44.5,1580,24.1,32.0,649.0
+Westmorland and Lonsdale,E14001580,England,947,66.6,49.4,947,0.0,7.0,649.0
+Weston-super-Mare,E14001581,England,1455,45.6,31.5,1609,9.6,533.0,649.0
+Wetherby and Easingwold,E14001582,England,1349,64.8,46.3,1571,14.1,23.0,649.0
+Whitehaven and Workington,E14001583,England,735,52.0,37.3,735,0.0,369.0,649.0
+Widnes and Halewood,E14001584,England,1273,43.5,29.1,1273,0.0,568.0,649.0
+Wigan,E14001585,England,1636,44.9,32.5,1636,0.0,546.0,649.0
+Wimbledon,E14001586,England,3604,58.6,39.8,4161,13.4,195.0,649.0
+Winchester,E14001587,England,1559,64.9,44.3,1559,0.0,22.0,649.0
+Windsor,E14001588,England,2813,56.9,38.5,3010,6.5,241.0,649.0
+Wirral West,E14001589,England,1224,61.6,44.7,1224,0.0,89.0,649.0
+Witham,E14001590,England,1566,62.9,43.9,1566,0.0,60.0,649.0
+Witney,E14001591,England,1500,60.7,41.9,1500,0.0,114.0,649.0
+Woking,E14001592,England,2030,53.1,37.1,2030,0.0,336.0,649.0
+Wokingham,E14001593,England,1996,64.4,47.1,1996,0.0,29.0,649.0
+Wolverhampton North East,E14001594,England,1892,44.7,29.4,1892,0.0,550.0,649.0
+Wolverhampton South East,E14001595,England,3269,38.7,23.3,3411,4.2,625.0,649.0
+Wolverhampton West,E14001596,England,3736,40.9,26.0,3966,5.8,598.0,649.0
+Worcester,E14001597,England,1609,46.9,31.3,1609,0.0,492.0,649.0
+Worsley and Eccles,E14001598,England,1869,49.3,33.4,1869,0.0,443.0,649.0
+Worthing West,E14001599,England,1431,58.2,41.9,1652,13.4,204.0,649.0
+Wrexham,W07000111,Wales,1109,56.1,41.3,1109,0.0,266.0,649.0
+Wycombe,E14001600,England,2533,51.5,34.0,2533,0.0,382.0,649.0
+Wyre Forest,E14001601,England,1390,51.2,33.5,3008,53.8,392.0,649.0
+Wythenshawe and Sale East,E14001602,England,2093,51.0,33.2,2093,0.0,399.0,649.0
+Yeovil,E14001603,England,955,56.6,39.5,955,0.0,253.0,649.0
+Ynys Môn,W07000112,Wales,557,57.3,39.1,557,0.0,226.0,649.0
+York Central,E14001604,England,1282,52.0,33.9,1282,0.0,370.0,649.0
+York Outer,E14001605,England,1423,65.3,42.5,1423,0.0,18.0,649.0
