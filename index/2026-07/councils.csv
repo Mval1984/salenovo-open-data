@@ -34,7 +34,7 @@ Kirklees,Yorkshire and The Humber,401,399,334,334,378,341,160.0,0.005,0.107,21,0
 "Bristol, City of",South West,399,385,314,293,391,352,159.6,0.035,0.093,29,0
 Sheffield,Yorkshire and The Humber,399,397,379,371,528,473,165.8,0.005,0.14,25,0
 North Yorkshire,Yorkshire and The Humber,396,360,312,302,376,345,160.6,0.091,0.106,28,0
-Bolton,North West,375,346,320,284,398,359,159.5,0.077,0.147,31,0
+Bolton,North West,375,346,320,284,398,359,159.5,0.077,0.147,32,0
 Cardiff,Wales,357,357,325,325,324,291,149.3,0.0,0.143,27,0
 Luton,East of England,355,355,320,320,390,337,140.1,0.0,0.093,25,0
 Wandsworth,London,348,348,332,332,338,302,142.1,0.0,0.109,16,0
@@ -120,7 +120,7 @@ Swansea,Wales,153,153,117,117,169,154,65.0,0.0,0.105,20,0
 Colchester,East of England,152,152,115,115,135,123,63.4,0.0,0.118,9,2
 Norwich,East of England,152,152,135,135,119,110,61.7,0.0,0.118,8,0
 Hertsmere,East of England,147,147,145,145,154,143,63.7,0.0,0.197,12,0
-Chelmsford,East of England,146,146,152,152,144,131,62.7,0.0,0.137,11,2
+Chelmsford,East of England,146,146,152,152,144,131,62.7,0.0,0.137,11,1
 Elmbridge,South East,144,144,122,122,127,118,62.0,0.0,0.09,10,0
 Stockton-on-Tees,North East,139,136,137,137,159,145,58.6,0.022,0.165,10,0
 Portsmouth,South East,138,138,150,150,171,153,57.5,0.0,0.152,11,0

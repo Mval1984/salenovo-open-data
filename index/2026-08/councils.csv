@@ -44,7 +44,7 @@ Cheshire East,North West,292,292,308,308,315,293,126.1,0.0,0.151,37,0
 Doncaster,Yorkshire and The Humber,292,292,318,318,238,212,96.3,0.0,0.089,12,0
 North Yorkshire,Yorkshire and The Humber,292,281,396,360,370,343,123.1,0.038,0.154,28,0
 Havering,London,285,285,329,329,310,285,119.9,0.0,0.151,22,9
-Salford,North West,270,249,323,304,335,304,115.0,0.078,0.196,29,0
+Salford,North West,270,249,323,304,335,304,115.0,0.078,0.196,30,0
 Greenwich,London,268,267,295,287,404,358,109.5,0.004,0.112,30,0
 Milton Keynes,South East,268,267,324,324,328,301,112.4,0.004,0.179,26,0
 Stockport,North West,268,248,294,267,284,263,111.4,0.075,0.16,23,0
@@ -80,7 +80,7 @@ Central Bedfordshire,East of England,197,197,213,213,220,204,84.3,0.0,0.142,24,0
 North Northamptonshire,East Midlands,197,197,253,253,227,209,79.7,0.0,0.102,17,0
 Wigan,North West,193,173,218,200,199,181,71.9,0.104,0.15,17,0
 Wakefield,Yorkshire and The Humber,192,192,193,193,172,156,79.9,0.0,0.141,21,0
-Bexley,London,188,181,226,215,248,227,80.5,0.037,0.106,19,0
+Bexley,London,188,181,226,215,248,227,80.5,0.037,0.106,20,0
 Kensington and Chelsea,London,187,166,228,209,213,191,78.0,0.112,0.16,18,0
 Rochdale,North West,183,178,223,212,235,213,72.3,0.027,0.087,17,0
 Blackburn with Darwen,North West,181,181,163,163,150,136,66.4,0.0,0.083,22,0
@@ -158,7 +158,7 @@ North Hertfordshire,East of England,96,96,103,103,102,95,42.1,0.0,0.188,8,0
 Cherwell,South East,95,95,94,94,120,111,38.0,0.0,0.095,9,0
 Telford and Wrekin,West Midlands,95,95,86,86,98,89,38.6,0.0,0.189,8,0
 Watford,East of England,95,95,131,131,135,123,39.5,0.0,0.147,11,0
-Braintree,East of England,94,94,77,77,88,82,39.6,0.0,0.106,9,5
+Braintree,East of England,94,94,77,77,88,82,39.6,0.0,0.106,10,5
 Dundee City,Scotland,94,94,98,98,110,101,39.5,0.0,0.16,7,0
 Gateshead,North East,93,93,130,130,121,111,38.2,0.0,0.14,5,0
 Carmarthenshire,Wales,92,92,85,85,78,72,39.4,0.0,0.12,11,0
@@ -239,7 +239,7 @@ Tendring,East of England,62,62,69,69,65,60,24.6,0.0,0.113,6,2
 Ashfield,East Midlands,61,61,55,55,58,53,25.1,0.0,0.148,6,0
 Broadland,East of England,61,61,64,64,51,48,25.1,0.0,0.066,6,0
 Cannock Chase,West Midlands,61,61,61,61,60,56,25.1,0.0,0.066,7,0
-East Devon,South West,61,61,64,64,70,66,26.0,0.0,0.098,8,0
+East Devon,South West,61,61,64,64,70,66,26.0,0.0,0.098,9,0
 Fylde,North West,61,54,69,63,58,54,26.8,0.115,0.066,12,0
 Harborough,East Midlands,61,61,78,78,63,59,26.8,0.0,0.197,3,0
 Wrexham,Wales,61,61,64,64,79,73,24.9,0.0,0.098,5,0
