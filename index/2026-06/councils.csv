@@ -3,8 +3,8 @@ Camden,London,3526,355,,,3366.0,2089.0,1195.2,0.899,0.098,333,0
 Hackney,London,2953,414,,,2363.0,1450.0,1878.3,0.86,0.133,206,0
 Islington,London,2278,246,,,2264.0,1491.0,733.5,0.892,0.089,211,0
 Westminster,London,1658,548,,,1754.0,1373.0,822.6,0.669,0.171,119,0
-Birmingham,West Midlands,1473,1207,,,1716.0,1157.0,596.7,0.181,0.141,111,0
-Manchester,North West,1193,790,,,1400.0,972.0,404.1,0.338,0.102,89,0
+Birmingham,West Midlands,1473,1207,,,1716.0,1157.0,596.7,0.181,0.141,112,0
+Manchester,North West,1193,790,,,1400.0,972.0,404.1,0.338,0.102,90,0
 Newham,London,961,874,,,911.0,560.0,348.3,0.091,0.061,46,0
 Tower Hamlets,London,959,570,,,847.0,600.0,387.1,0.406,0.12,71,0
 Redbridge,London,722,606,,,721.0,510.0,289.9,0.161,0.151,42,0
@@ -26,7 +26,7 @@ Hounslow,London,412,370,,,430.0,299.0,167.5,0.102,0.15,26,0
 Barking and Dagenham,London,407,386,,,443.0,292.0,158.0,0.052,0.069,31,2
 Buckinghamshire,South East,403,352,,,575.0,458.0,168.8,0.127,0.122,16,0
 Leicester,East Midlands,398,333,,,521.0,359.0,159.9,0.163,0.161,27,0
-Coventry,West Midlands,397,279,,,548.0,361.0,142.4,0.297,0.103,30,0
+Coventry,West Midlands,397,279,,,548.0,361.0,142.4,0.297,0.103,31,0
 Sheffield,Yorkshire and The Humber,379,324,,,500.0,367.0,156.0,0.145,0.113,24,0
 West Northamptonshire,East Midlands,379,328,,,362.0,268.0,155.3,0.135,0.09,24,0
 Wolverhampton,West Midlands,368,337,,,305.0,211.0,146.1,0.084,0.13,44,0
@@ -39,7 +39,7 @@ Southwark,London,334,294,,,445.0,291.0,139.9,0.12,0.129,18,0
 Wandsworth,London,332,308,,,333.0,241.0,139.6,0.072,0.127,28,0
 Greenwich,London,328,293,,,503.0,334.0,134.5,0.107,0.11,29,0
 Cardiff,Wales,325,283,,,351.0,259.0,134.8,0.129,0.151,19,0
-Salford,North West,324,266,,,328.0,238.0,136.1,0.179,0.222,28,0
+Salford,North West,324,266,,,328.0,238.0,136.1,0.179,0.222,29,0
 Bromley,London,322,238,,,372.0,299.0,128.5,0.261,0.146,33,0
 Bolton,North West,320,254,,,392.0,294.0,138.6,0.206,0.097,32,0
 Luton,East of England,320,276,,,372.0,241.0,125.1,0.138,0.075,11,0
@@ -50,12 +50,12 @@ Doncaster,Yorkshire and The Humber,297,186,,,267.0,182.0,97.5,0.374,0.101,17,0
 Lambeth,London,297,268,,,368.0,255.0,123.3,0.098,0.125,25,0
 Milton Keynes,South East,293,259,,,321.0,244.0,119.3,0.116,0.102,24,0
 "Bournemouth, Christchurch and Poole",South West,289,237,,,313.0,238.0,119.4,0.18,0.111,33,0
-Trafford,North West,289,198,,,306.0,244.0,132.7,0.315,0.204,22,0
+Trafford,North West,289,198,,,306.0,244.0,132.7,0.315,0.204,23,0
 Merton,London,288,206,,,387.0,292.0,115.5,0.285,0.115,18,0
 Nottingham,East Midlands,284,247,,,394.0,280.0,116.0,0.13,0.158,12,0
-"Herefordshire, County of",West Midlands,283,108,,,310.0,253.0,113.5,0.618,0.064,36,0
+"Herefordshire, County of",West Midlands,283,108,,,310.0,253.0,113.5,0.618,0.064,37,0
 Havering,London,268,231,,,339.0,258.0,113.1,0.138,0.16,13,2
-Oldham,North West,266,212,,,288.0,203.0,107.3,0.203,0.135,22,0
+Oldham,North West,266,212,,,288.0,203.0,107.3,0.203,0.135,23,0
 Slough,South East,261,250,,,270.0,190.0,103.5,0.042,0.142,10,0
 Walsall,West Midlands,258,217,,,273.0,193.0,105.1,0.159,0.132,14,0
 Cornwall,South West,252,237,,,264.0,213.0,105.7,0.06,0.143,28,0
@@ -76,11 +76,11 @@ Peterborough,East of England,218,177,,,264.0,182.0,85.8,0.188,0.11,11,0
 North Lanarkshire,Scotland,214,186,,,201.0,146.0,88.7,0.131,0.079,12,0
 Kensington and Chelsea,London,213,173,,,303.0,211.0,88.3,0.188,0.127,9,0
 Central Bedfordshire,East of England,209,181,,,216.0,170.0,88.8,0.134,0.11,19,0
-Lewisham,London,206,196,,,360.0,239.0,85.3,0.049,0.087,18,0
+Lewisham,London,206,196,,,360.0,239.0,85.3,0.049,0.087,19,0
 South Lanarkshire,Scotland,206,162,,,228.0,175.0,86.6,0.214,0.15,10,0
 Wigan,North West,204,163,,,228.0,167.0,77.8,0.201,0.157,21,0
 Wakefield,Yorkshire and The Humber,197,184,,,237.0,172.0,81.5,0.066,0.127,15,0
-Warrington,North West,197,119,,,218.0,165.0,93.5,0.396,0.168,8,0
+Warrington,North West,197,119,,,218.0,165.0,93.5,0.396,0.168,9,0
 Bury,North West,196,136,,,236.0,184.0,85.5,0.306,0.26,14,0
 Blackburn with Darwen,North West,195,148,,,154.0,112.0,68.0,0.241,0.154,17,0
 Derby,East Midlands,194,142,,,281.0,204.0,83.7,0.268,0.17,10,0
@@ -115,7 +115,7 @@ Wokingham,South East,143,115,,,148.0,121.0,59.2,0.196,0.133,14,0
 Southampton,South East,142,130,,,193.0,137.0,58.1,0.085,0.12,8,0
 Windsor and Maidenhead,South East,140,120,,,153.0,123.0,60.4,0.143,0.093,9,0
 Reading,South East,139,130,,,154.0,114.0,55.0,0.065,0.101,14,0
-Middlesbrough,North East,137,110,,,133.0,88.0,56.6,0.197,0.095,8,0
+Middlesbrough,North East,137,110,,,133.0,88.0,56.6,0.197,0.095,9,0
 Stockton-on-Tees,North East,137,109,,,117.0,90.0,58.6,0.204,0.131,11,0
 Norwich,East of England,135,103,,,133.0,107.0,57.3,0.237,0.222,9,0
 Shropshire,West Midlands,134,117,,,165.0,132.0,58.1,0.127,0.209,15,0
@@ -123,11 +123,11 @@ Calderdale,Yorkshire and The Humber,133,120,,,187.0,134.0,53.6,0.098,0.135,8,0
 "Kingston upon Hull, City of",Yorkshire and The Humber,133,126,,,243.0,157.0,53.4,0.053,0.098,12,0
 Fife,Scotland,132,119,,,161.0,120.0,56.8,0.098,0.182,18,0
 North Somerset,South West,128,109,,,149.0,116.0,56.6,0.148,0.211,13,0
-Warwick,West Midlands,128,85,,,132.0,111.0,48.8,0.336,0.109,12,0
+Warwick,West Midlands,128,85,,,132.0,111.0,48.8,0.336,0.109,13,0
 Ipswich,East of England,126,79,,,131.0,89.0,49.3,0.373,0.103,12,0
 Swindon,South West,126,114,,,175.0,130.0,52.5,0.095,0.095,11,0
 Aberdeen City,Scotland,125,105,,,160.0,123.0,53.4,0.16,0.136,4,0
-Elmbridge,South East,122,98,,,121.0,99.0,52.0,0.197,0.197,8,0
+Elmbridge,South East,122,98,,,121.0,99.0,52.0,0.197,0.197,9,0
 Reigate and Banstead,South East,121,116,,,98.0,79.0,50.7,0.041,0.091,17,0
 Charnwood,East Midlands,120,113,,,108.0,83.0,49.9,0.058,0.167,6,0
 Maidstone,South East,119,105,,,143.0,110.0,51.3,0.118,0.118,15,0
@@ -212,7 +212,7 @@ Horsham,South East,77,66,,,114.0,92.0,33.2,0.143,0.13,7,0
 South Oxfordshire,South East,77,68,,,102.0,84.0,34.0,0.117,0.091,6,0
 Swale,South East,77,67,,,84.0,66.0,33.9,0.13,0.208,4,0
 North East Lincolnshire,Yorkshire and The Humber,76,68,,,121.0,77.0,31.7,0.105,0.066,2,0
-Newcastle-under-Lyme,West Midlands,75,68,,,95.0,73.0,31.0,0.093,0.107,4,0
+Newcastle-under-Lyme,West Midlands,75,68,,,95.0,73.0,31.0,0.093,0.107,5,0
 Amber Valley,East Midlands,74,63,,,66.0,52.0,32.4,0.149,0.162,4,0
 Exeter,South West,73,51,,,83.0,65.0,31.5,0.301,0.178,4,0
 Lichfield,West Midlands,73,58,,,75.0,60.0,30.5,0.205,0.11,7,0
